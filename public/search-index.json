@@ -1,0 +1,560 @@
+[
+  {
+    "type": "Book",
+    "title": "Beyond Common Sense",
+    "subtitle": "Intuition (Pragyan) and Its Link to Consciousness & Natural Law",
+    "description": "An exploration of intuition (Pragyan), consciousness, and how direct knowing transcends ordinary sensory reasoning.",
+    "language": "en",
+    "category": "Philosophy & Consciousness",
+    "url": "/library/read/?slug=beyond-common-sense"
+  },
+  {
+    "type": "Book",
+    "title": "Pragyan Brahma · प्रज्ञानं ब्रह्म",
+    "subtitle": "Abstract Intelligence, Faith & Dharma through Sanskrit Philosophy",
+    "description": "Examines abstract intelligence, faith, and dharma through classical Sanskrit philosophical frameworks.",
+    "language": "en",
+    "category": "Philosophy & Consciousness",
+    "url": "https://garudalife.in/pragyan-brahma"
+  },
+  {
+    "type": "Book",
+    "title": "Knowing",
+    "subtitle": "World Religions & Philosophies, and Their Paths to Ultimate Reality",
+    "description": "A comparative inquiry into world religions and philosophies, tracing their shared quest for direct knowing.",
+    "language": "en",
+    "category": "Philosophy & Consciousness",
+    "url": "/library/read/?slug=knowing"
+  },
+  {
+    "type": "Book",
+    "title": "A Logic of Every Being",
+    "subtitle": "A Unifying Logic Across Religion, Philosophy, Science & Spirituality",
+    "description": "Develops a unifying logical framework bridging religion, philosophy, empirical science, and spiritual inquiry.",
+    "language": "en",
+    "category": "Philosophy & Consciousness",
+    "url": "/library/read/?slug=a-logic-of-every-being"
+  },
+  {
+    "type": "Book",
+    "title": "Science of Yoga",
+    "subtitle": "The Scientific Foundations of Yogic Practice",
+    "description": "Investigates the physiological, cognitive, and philosophical foundations of yoga as an experiential science.",
+    "language": "en",
+    "category": "Yoga & Wellness",
+    "url": "/library/read/?slug=science-of-yoga"
+  },
+  {
+    "type": "Book",
+    "title": "योग विज्ञान (Yog Vigyan)",
+    "subtitle": "Science of Yoga — Hindi Edition",
+    "description": "योग विज्ञान का हिंदी संस्करण — योग की वैज्ञानिक और दार्शनिक आधारशिला।",
+    "language": "hi",
+    "category": "Yoga & Wellness",
+    "url": "https://amzn.in/d/9XuWoz4"
+  },
+  {
+    "type": "Book",
+    "title": "A Skyful of Love",
+    "subtitle": "A Poet-Pilot's View from the Cockpit — Love, Sky and the Infinite",
+    "description": "Verse written between flights and mountain trails — reflections on love, the sky, and the infinite.",
+    "language": "en",
+    "category": "Poetry & Literature",
+    "url": "https://www.amazon.in/full-love-Dr-Satinder-Singh-Malik/dp/939201404X"
+  },
+  {
+    "type": "Book",
+    "title": "Thank You for Existing",
+    "subtitle": "Poetry on the Beauty of Creation, the Soul, and the Nature of Love",
+    "description": "A poetry collection celebrating creation, gratitude, the soul, and the quiet depth of love.",
+    "language": "en",
+    "category": "Poetry & Literature",
+    "url": "https://amzn.in/d/dnOnUgD"
+  },
+  {
+    "type": "Book",
+    "title": "Colours of Love in the Sky",
+    "subtitle": "Poems of Flight, Longing & Consciousness",
+    "description": "Poetic reflections on aviation, human connection, and inner stillness.",
+    "language": "en",
+    "category": "Poetry & Literature",
+    "url": ""
+  },
+  {
+    "type": "Book",
+    "title": "आकाश में प्रेम के रंग",
+    "subtitle": "Colours of Love in the Sky — Hindi Edition",
+    "description": "आकाश, प्रेम और चेतना की अनुभूतियों को संजोए हुए हिंदी काव्य संग्रह।",
+    "language": "hi",
+    "category": "Poetry & Literature",
+    "url": ""
+  },
+  {
+    "type": "Book",
+    "title": "Air Regulations in India",
+    "subtitle": "DGCA ATPL Exam Series",
+    "description": "Comprehensive preparation guide on Indian Air Regulations for commercial and airline transport pilot examinations.",
+    "language": "en",
+    "category": "Aviation & Adventure",
+    "url": ""
+  },
+  {
+    "type": "Book",
+    "title": "The Real Constitution of Bharat",
+    "subtitle": "Indigenous Indian Philosophy Integrated with Modern Governance",
+    "description": "Integrates indigenous Indian philosophical principles with modern constitutional governance.",
+    "language": "en",
+    "category": "Governance & Society",
+    "url": "/library/read/?slug=the-real-constitution-of-bharat"
+  },
+  {
+    "type": "Book",
+    "title": "Ideal Constitution of a Just State",
+    "subtitle": "Governance Reform Through Reformative Justice & Sovereignty",
+    "description": "A blueprint for governance reform grounded in reformative justice, civic accountability, and sovereignty.",
+    "language": "en",
+    "category": "Governance & Society",
+    "url": "/library/read/?slug=ideal-constitution-of-a-just-state"
+  },
+  {
+    "type": "Book",
+    "title": "Line of Sight",
+    "subtitle": "Illustrated Aviation & Expedition Memoir",
+    "description": "From Su-30 MKI fighter cockpits to Himalayan ridges — an illustrated chronicle of flight and adventure.",
+    "language": "en",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=line-of-sight"
+  },
+  {
+    "type": "Book",
+    "title": "Adventure Tourism in India",
+    "subtitle": "Expeditions, Safety & Horizons Across the Subcontinent",
+    "description": "A comprehensive guide to mountaineering, trekking, aero-sports, and adventure tourism across India.",
+    "language": "en",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=adventure-tourism-in-india"
+  },
+  {
+    "type": "Book",
+    "title": "The Unbreakable Fitness",
+    "subtitle": "Strength, Conditioning and Sustainable Longevity",
+    "description": "Practical strength, endurance, and mental resilience forged through military aviation and mountaineering.",
+    "language": "en",
+    "category": "Yoga & Wellness",
+    "url": "/library/read/?slug=the-unbreakable-fitness"
+  },
+  {
+    "type": "Book",
+    "title": "Preparing for the SSB Interview",
+    "subtitle": "Character, Officer-Like Qualities & Clarity of Thought",
+    "description": "Guidance for defence aspirants on leadership, psychological clarity, and authentic self-presentation.",
+    "language": "en",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=preparing-for-the-ssb-interview"
+  },
+  {
+    "type": "Book",
+    "title": "A Life of Fulfilment",
+    "subtitle": "Living the Purushartha Framework Without Dogma",
+    "description": "A practical manual on balancing Dharma, Artha, Kama, and Moksha in modern life.",
+    "language": "en",
+    "category": "Philosophy & Consciousness",
+    "url": "/library/read/?slug=a-life-of-fulfilment"
+  },
+  {
+    "type": "Book",
+    "title": "Rediscovering Kosmos",
+    "subtitle": "The Plenum, Scale & Architecture of the Universe",
+    "description": "Bridges ancient cosmological insight with modern plenum physics and observational astronomy.",
+    "language": "en",
+    "category": "Science & Cosmology",
+    "url": "/library/read/?slug=rediscovering-kosmos"
+  },
+  {
+    "type": "Book",
+    "title": "IME Cosmos: Edition 3.1 (Illustrated)",
+    "subtitle": "One Medium, Three Levels, and the Physics of the Plenum",
+    "description": "Dr Satinder Singh Malik develops his proposed Info-Magneto-Electrostatic framework across 23 chapters and 36 postulates.",
+    "language": "en",
+    "category": "Science & Cosmology",
+    "url": "/library/read/?slug=ime-cosmos-edition-3"
+  },
+  {
+    "type": "Book",
+    "title": "दृष्टिकोण (Drishtikon)",
+    "subtitle": "Line of Sight — Hindi Illustrated Edition",
+    "description": "दृष्टिकोण — एक फाइटर पायलट के जीवन, साहस और आकाश के अनुभवों का सचित्र हिंदी संस्करण।",
+    "language": "hi",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=drishtikon-hindi"
+  },
+  {
+    "type": "Book",
+    "title": "एस एस बी (SSB) इंटरव्यू की तैयारी",
+    "subtitle": "Preparing for the SSB Interview — Hindi Edition",
+    "description": "रक्षा सेवाओं के अभ्यर्थियों के लिए एस एस बी (SSB) इंटरव्यू, नेतृत्व और मानसिक स्पष्टता की संपूर्ण हिंदी मार्गदर्शिका।",
+    "language": "hi",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=ssb-interview-hindi"
+  },
+  {
+    "type": "Book",
+    "title": "Embraer 175 Simulator Check Preparation Book",
+    "subtitle": "Type Rating & Simulator Check Guide for Commercial Pilots",
+    "description": "Practical, operational preparation manual for Embraer 175 simulator assessments, normal and abnormal procedures, and crew coordination.",
+    "language": "en",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=embraer-175-simulator-check"
+  },
+  {
+    "type": "Book",
+    "title": "सत, रजस और तमस का ब्रह्माण्ड",
+    "subtitle": "Cosmology & the Three Gunas — Hindi Edition",
+    "description": "सत, रजस और तमस के त्रिगुणात्मक सिद्धांत के माध्यम से ब्रह्माण्ड, प्रकृति और चेतना की व्याख्या।",
+    "language": "hi",
+    "category": "Science & Cosmology",
+    "url": "/library/read/?slug=sat-rajas-tamas-ka-brahmand"
+  },
+  {
+    "type": "Book",
+    "title": "भारत में वायु नियमन",
+    "subtitle": "Air Regulations in India — Hindi Illustrated Edition",
+    "description": "डीजीसीए (DGCA) और भारतीय विमानन परीक्षाओं के लिए भारत में वायु नियमन का सचित्र हिंदी संस्करण।",
+    "language": "hi",
+    "category": "Aviation & Adventure",
+    "url": "/library/read/?slug=air-regulations-in-india-hindi"
+  },
+  {
+    "type": "Book",
+    "title": "अटूट स्वास्थ्य",
+    "subtitle": "The Unbreakable Fitness — Hindi Edition",
+    "description": "शारीरिक शक्ति, सहनशक्ति और दीर्घायु जीवन के लिए व्यावहारिक हिंदी मार्गदर्शिका।",
+    "language": "hi",
+    "category": "Yoga & Wellness",
+    "url": "/library/read/?slug=atut-swasthya-hindi"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Equivalence Principle Three Channels - Malik 2026",
+    "subtitle": "Plenum Gravity & Equivalence · Current",
+    "description": "Three Channels of Gravitational Coupling and a Parameter-Free Violation of a Few Parts in 10¹⁵\n\nSatinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science, Kurukshetra, Haryana, India\n\nORCID: 0000-0002-6743-2102. adventuressmalik@gmail.com\n\nAbstract. The weak equivalence principle states that inertial and gravitational mass are equal; Newtonian mechanics assumes it and general re",
+    "language": "en",
+    "category": "Plenum Gravity & Equivalence",
+    "url": "/science/?paper=equivalence-principle-three-channels-malik-2026"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Ontological Architecture of the Toroidal Cosmos",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Electrodynamic Celestial Mechanics\n\nAbstract\n\nThis comprehensive treatise unifies the ontological framework of the Upanishadic Triad (Sattva,\n\nRajas, and Tamas) with the physical realities of Electrodynamic Celestial Mechanics. By\n\nmapping these ancient philosophical states onto the geometry of the celestial plenum, magnetic\n\nflux, and quantum fluid dynamics, this paper presents a fully resolved mechanical blueprint ",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=the-ontological-architecture-of-the-toroidal-cosmos"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Recalculating the Mass of Earth Final 2026",
+    "subtitle": "Plenum Gravity & Equivalence · Current",
+    "description": "Research Paper\n\nRecalculating the Mass of Earth\n\nThe Bipartite Nature of Mass and the Recovery of Atomic Mass from Dodecahedral Quanta\n\nDr Satinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102   |   Manuscript class: Foundational and Theoretical Physics, 2026\n\nContents\n\nAbstract\t3\n\nPart I. The Problem of Planetary Mass\t3",
+    "language": "en",
+    "category": "Plenum Gravity & Equivalence",
+    "url": "/science/?paper=recalculating-the-mass-of-earth-final-2026"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Celestial Electrodynamics - Malik 2026 IJMPD",
+    "subtitle": "Celestial Electrodynamics · Current",
+    "description": "A Unified Plenum, Bipartite-Mass and Magneto-Kinematic Framework for Planetary Dynamics without the Gravitational Constant",
+    "language": "en",
+    "category": "Celestial Electrodynamics",
+    "url": "/science/?paper=celestial-electrodynamics-malik-2026-ijmpd"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Fundamental Nature of Space Time",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Malik, SS | The Fundamental Nature of Space-Time | 2026\n\nThe Fundamental Nature of Space-Time\n\nA Tripartite Reformulation in the Info-Magneto-Electrostatic (IME) Cosmos\n\nSpace as Inert Formatting Energy, Time as the Flowing Magnetic Flux of the Central Cosmic Torus,\n\nand the Variable Speed of Light as the Carrier Wave of a Real Plenum\n\nSatinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Phi",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=the-fundamental-nature-of-space-time"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Fundamental Nature of Dimensions FOS",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Dr Satinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science, Haryana, India\n\nORCID: 0000-0002-6743-2102 e-mail: adventuressmalik@gmail.com",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=fundamental-nature-of-dimensions-fos"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Quantum Nature Below the Fractal Floor Final",
+    "subtitle": "Quantum & Foundations · Current",
+    "description": "Malik, S. S. | Quantum Nature Below the Lower Limit of the Fractal Cosmos | 2026\n\nThe Quantum Nature Below the Lower Limit\n\nof the Fractal Cosmos\n\nA Geometric and Informational Account of Quantisation, Wave-Particle Duality, Superposition, and\n\nEntanglement in the Info-Magneto-Electrostatic (IME) Plenum, with a Calibration of the Base-Unit Mass and\n\na Falsifiable Test against the Particle Spectrum\n\nDr Satinder Singh ",
+    "language": "en",
+    "category": "Quantum & Foundations",
+    "url": "/science/?paper=quantum-nature-below-the-fractal-floor-final"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Principles of the Quantum World - Malik 2026 FoP",
+    "subtitle": "Quantum & Foundations · Current",
+    "description": "Principles of the Quantum World\n\nThe Vaiśeṣika Categories as an Ontology for Quanta, Composition, and Persistence\n\nSatinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science, Kurukshetra, Haryana, India\n\nORCID: 0000-0002-6743-2102. Corresponding author: adventuressmalik@gmail.com",
+    "language": "en",
+    "category": "Quantum & Foundations",
+    "url": "/science/?paper=principles-of-the-quantum-world-malik-2026-fop"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Electrodynamic Planetary Distribution - Malik 2026 IJMPD",
+    "subtitle": "Celestial Electrodynamics · Current",
+    "description": "Kepler’s Laws from the Radial Channel, a Count-Coupling Test for the Planets, and Quantitative Tests of Density Sorting, Headwind Ellipticity and the n² Orbital Ladder",
+    "language": "en",
+    "category": "Celestial Electrodynamics",
+    "url": "/science/?paper=electrodynamic-planetary-distribution-malik-2026-ijmpd"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Weak Equivalence Principle as a Counting Theorem - Malik 2026 IJMPD",
+    "subtitle": "Plenum Gravity & Equivalence · Current",
+    "description": "Dr Satinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "Plenum Gravity & Equivalence",
+    "url": "/science/?paper=the-weak-equivalence-principle-as-a-counting-theorem-malik-2026-ijmpd"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Birth of the Cosmos Final Version",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Malik, SS | The Birth of the Cosmos in the IME Cosmos | 2026\n\nThe Birth of the Cosmos\n\nAn Ordered Genesis in the Info-Magneto-Electrostatic (IME) Cosmos\n\nContinuous Creation, the Convergent Plenum, and the Reformatting of Mass, Time, and Energy\n\nDr Satinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=the-birth-of-the-cosmos-final-version"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Resolving Wave Particle Duality in IME Cosmos",
+    "subtitle": "Quantum & Foundations · Current",
+    "description": "Malik SS | Resolving Wave Particle Duality of Light in the IME Cosmos | 2026\n\nResolving Wave Particle Duality of Light in the IME Cosmos\n\nA Medium-Based Reformulation of Electromagnetic Wave Transport\n\nin the Info-Magneto-Electrostatic Cosmos\n\nSatinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102\n\nAbstract\n\nFor more than three centuries the th",
+    "language": "en",
+    "category": "Quantum & Foundations",
+    "url": "/science/?paper=resolving-wave-particle-duality-in-ime-cosmos"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Shape of Cosmos Final",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "A Tripartite Electrodynamic Architecture of the Info Magneto Electrostatic (IME) Cosmos\n\nDr Satinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=shape-of-cosmos-final"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Variable Light Speed and Cosmic Scale Measurement",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Malik, SS | Variable Light Speed and Cosmic Scale Measurement | 2026\n\nVariable Light Speed and Cosmic Scale Measurement\n\nElectromagnetic Wave Propagation in the Info-Magneto-Electrostatic (IME) Cosmos\n\nDr Satinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=variable-light-speed-and-cosmic-scale-measurement"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Electrodynamic Meteorology Revisited - Malik 2026",
+    "subtitle": "Celestial Electrodynamics · Current",
+    "description": "The Coriolis Effect, the Seasons and the Solar Energy Budget Tested in a Plenum Framework\n\nSatinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science, Kurukshetra, Haryana, India\n\nORCID: 0000-0002-6743-2102. adventuressmalik@gmail.com",
+    "language": "en",
+    "category": "Celestial Electrodynamics",
+    "url": "/science/?paper=electrodynamic-meteorology-revisited-malik-2026"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Electrodynamic Theory of g - Malik 2026 FoP",
+    "subtitle": "Celestial Electrodynamics · Current",
+    "description": "The Electrodynamic Theory of g\n\nWeight as the Push of the Plenum Whirlpool, from the Count of Matter to the Latitude Profile of Gravity\n\nSatinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science, Kurukshetra, Haryana, India\n\nORCID: 0000-0002-6743-2102. Corresponding author: adventuressmalik@gmail.com",
+    "language": "en",
+    "category": "Celestial Electrodynamics",
+    "url": "/science/?paper=the-electrodynamic-theory-of-g-malik-2026-fop"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Information Geometry of the IME Cosmos",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "Malik, S. S. | Information Geometry of the IME Cosmos | 2026\n\nInformation Geometry of the IME Cosmos\n\nThe Rhombic Dodecahedral Plenum, the Harmonic Constants,\n\nand the Finite Toroidal Architecture of a Formatted Cosmos\n\nDr Satinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=information-geometry-of-the-ime-cosmos"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Axiom or Theorem - Malik 2026",
+    "subtitle": "Interdisciplinary · Current",
+    "description": "Keywords\n\nequivalence principle; inertial mass; gravitational mass; ontological identity; eliminative reasoning; spacetime functionalism",
+    "language": "en",
+    "category": "Interdisciplinary",
+    "url": "/science/?paper=axiom-or-theorem-malik-2026"
+  },
+  {
+    "type": "Research Paper",
+    "title": "The Stalled Engine of Venus - Malik 2026",
+    "subtitle": "Celestial Electrodynamics · Current",
+    "description": "Dr Satinder Singh Malik\n\nIndependent Researcher in Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102",
+    "language": "en",
+    "category": "Celestial Electrodynamics",
+    "url": "/science/?paper=the-stalled-engine-of-venus-malik-2026"
+  },
+  {
+    "type": "Research Paper",
+    "title": "Interplay of Info-Magneto-Elecrostatic Forces in Cosmos",
+    "subtitle": "IME Cosmos & Spacetime · Current",
+    "description": "patterns – spherical, inflated torus, and hollow elliptical disc.\n\nEmbedded Model for all 3 forces – Embedded Info sphere, embedded torus and\n\nembedded vortex\n\nVertical Levels of physics in the cosmos – the lowest level we are talking about\n\ntoday is Plasma marked a fluidic EM",
+    "language": "en",
+    "category": "IME Cosmos & Spacetime",
+    "url": "/science/?paper=interplay-of-info-magneto-elecrostatic-forces-in-cosmos"
+  },
+  {
+    "type": "Research Paper",
+    "title": "VSL & Kinematics of the Celestial Plenum",
+    "subtitle": "Plenum Gravity & Equivalence · Current",
+    "description": "The Variable Speed of Light and the\n\nKinematics of the Celestial Plenum\n\nSatinder Singh Malik\n\nIndependent Researcher in the Foundations of Physics and Philosophy of Science\n\nORCID: 0000-0002-6743-2102\n\nIn standard cosmology, the Hubble Tension arises from an assumption of Lorentz invariance—the belief\n\nthat the speed of light (c) is a universal constant regardless of the environment. Hydrodynamic Celestial\n\nMechanic",
+    "language": "en",
+    "category": "Plenum Gravity & Equivalence",
+    "url": "/science/?paper=vsl-kinematics-of-the-celestial-plenum"
+  },
+  {
+    "type": "Venture",
+    "title": "Maximus's Arthashastra",
+    "subtitle": "FinTech & Quantitative Systems",
+    "description": "Trading software, the API, and the philosophy behind both.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://wealth.adventuressmalik.com"
+  },
+  {
+    "type": "Venture",
+    "title": "Stork Life",
+    "subtitle": "Philosophy & Counselling",
+    "description": "Free spiritual counselling & writing on consciousness.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://storklife.org"
+  },
+  {
+    "type": "Venture",
+    "title": "BlueMax Studios",
+    "subtitle": "Film, Series & Creative Production",
+    "description": "Independent film, series, and creative production studio.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://bluemaxstudios.com"
+  },
+  {
+    "type": "Venture",
+    "title": "Hello Flight",
+    "subtitle": "Aviation & Travel",
+    "description": "Charter and travel booking, plus the operations console.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://helloflight.in"
+  },
+  {
+    "type": "Venture",
+    "title": "Republic CyberIntel",
+    "subtitle": "Cybersecurity",
+    "description": "Cyber intelligence and threat research for organisations.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://republiccyberintel.com"
+  },
+  {
+    "type": "Venture",
+    "title": "Youth Travel",
+    "subtitle": "Adventure & Travel",
+    "description": "Journeys for people young enough to sleep badly and not mind.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://youthtravel.in"
+  },
+  {
+    "type": "Venture",
+    "title": "Democracy India",
+    "subtitle": "Civic Technology",
+    "description": "Civic technology: making public information legible to the public.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://democracyindia.com"
+  },
+  {
+    "type": "Venture",
+    "title": "The Unbreakable Fitness",
+    "subtitle": "Health & Conditioning",
+    "description": "Strength, conditioning and the long unglamorous middle of getting fit.",
+    "language": "en",
+    "category": "Ventures",
+    "url": "https://theunbreakablefitness.com/"
+  },
+  {
+    "type": "Page",
+    "title": "My Journey & Biography",
+    "subtitle": "",
+    "description": "IAF Su-30 MKI fighter pilot, airline captain, mountaineer, researcher, author, and musician.",
+    "language": "en",
+    "category": "Site",
+    "url": "/journey/"
+  },
+  {
+    "type": "Page",
+    "title": "Aviation Portfolio",
+    "subtitle": "",
+    "description": "Indian Air Force Su-30 MKI career and commercial airline captaincy.",
+    "language": "en",
+    "category": "Site",
+    "url": "/aviation/"
+  },
+  {
+    "type": "Page",
+    "title": "Mountaineering & Adventures",
+    "subtitle": "",
+    "description": "Kilimanjaro, Mt Elbrus, Stok Kangri, Antarctica, Mt Kailash & Mansarovar.",
+    "language": "en",
+    "category": "Site",
+    "url": "/adventures/"
+  },
+  {
+    "type": "Page",
+    "title": "Philosophy & Yoga (Purushartha)",
+    "subtitle": "",
+    "description": "Dharma, Artha, Kama, and Moksha taught without dogma.",
+    "language": "en",
+    "category": "Site",
+    "url": "/philosophy/"
+  },
+  {
+    "type": "Page",
+    "title": "Lectures & Audiobooks",
+    "subtitle": "",
+    "description": "Audio companions, video lectures, and talks.",
+    "language": "en",
+    "category": "Site",
+    "url": "/lectures/"
+  },
+  {
+    "type": "Page",
+    "title": "Music & Poetry",
+    "subtitle": "",
+    "description": "Original songs on Spotify, Apple Music, and YouTube.",
+    "language": "en",
+    "category": "Site",
+    "url": "/music/"
+  },
+  {
+    "type": "Page",
+    "title": "Contact Dr Satinder Singh Malik",
+    "subtitle": "",
+    "description": "Email, phone, and Stork Life spiritual lectures.",
+    "language": "en",
+    "category": "Site",
+    "url": "/contact/"
+  }
+]

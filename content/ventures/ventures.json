@@ -1,0 +1,75 @@
+[
+  {
+    "id": "maximus",
+    "name": "Maximus's Arthashastra",
+    "category": "FinTech & Quantitative Systems",
+    "url": "https://wealth.adventuressmalik.com",
+    "image": "assets/site-maximus.webp",
+    "description": "Trading software, the API, and the philosophy behind both.",
+    "status": "Active",
+    "flagship": true
+  },
+  {
+    "id": "storklife",
+    "name": "Stork Life",
+    "category": "Philosophy & Counselling",
+    "url": "https://storklife.org",
+    "image": "assets/site-storklife.webp",
+    "description": "Free spiritual counselling & writing on consciousness.",
+    "status": "Active"
+  },
+  {
+    "id": "bluemaxstudios",
+    "name": "BlueMax Studios",
+    "category": "Film, Series & Creative Production",
+    "url": "https://bluemaxstudios.com",
+    "image": "assets/site-bluemaxstudios.webp",
+    "description": "Independent film, series, and creative production studio.",
+    "status": "Active"
+  },
+  {
+    "id": "helloflight",
+    "name": "Hello Flight",
+    "category": "Aviation & Travel",
+    "url": "https://helloflight.in",
+    "image": "assets/site-helloflight.webp",
+    "description": "Charter and travel booking, plus the operations console.",
+    "status": "Active"
+  },
+  {
+    "id": "republiccyberintel",
+    "name": "Republic CyberIntel",
+    "category": "Cybersecurity",
+    "url": "https://republiccyberintel.com",
+    "image": "assets/site-republiccyberintel.webp",
+    "description": "Cyber intelligence and threat research for organisations.",
+    "status": "Active"
+  },
+  {
+    "id": "youthtravel",
+    "name": "Youth Travel",
+    "category": "Adventure & Travel",
+    "url": "https://youthtravel.in",
+    "image": "assets/site-youthtravel.webp",
+    "description": "Journeys for people young enough to sleep badly and not mind.",
+    "status": "Active"
+  },
+  {
+    "id": "democracyindia",
+    "name": "Democracy India",
+    "category": "Civic Technology",
+    "url": "https://democracyindia.com",
+    "image": "assets/site-democracyindia.webp",
+    "description": "Civic technology: making public information legible to the public.",
+    "status": "Active"
+  },
+  {
+    "id": "unbreakablefitness",
+    "name": "The Unbreakable Fitness",
+    "category": "Health & Conditioning",
+    "url": "https://theunbreakablefitness.com/",
+    "image": "assets/site-unbreakable-fitness.webp",
+    "description": "Strength, conditioning and the long unglamorous middle of getting fit.",
+    "status": "Active"
+  }
+]

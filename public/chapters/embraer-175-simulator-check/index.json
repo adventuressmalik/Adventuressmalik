@@ -1,0 +1,79 @@
+[
+  {
+    "index": 1,
+    "title": "Embraer 175 Simulator Check Preparation Book",
+    "file": "ch-001.html",
+    "word_count": 102,
+    "preview": "Embraer 175 Simulator Check Preparation Book Captain (Dr) Satinder Singh Malik Unofficial Study & Simulator Recurrent Guide — EMB-175 LR (GE CF34-8E5 / APS 2300) | Star Air Operations Reference Baseline: AFM-1479-194 (Rev 29), AOM-1502-194 (Rev 2), QRH-370"
+  },
+  {
+    "index": 2,
+    "title": "MASTER TABLE OF CONTENTS & BUILD ROADMAP",
+    "file": "ch-002.html",
+    "word_count": 340,
+    "preview": "MASTER TABLE OF CONTENTS & BUILD ROADMAP Phase / Volume Content Scope & Manual Coverage Front Matter & Philosophy Foreword, E175 Golden Rules, EICAS & Crew Coordination Philosophy (PF/PM Task Sharing) Part 1: E175 Limitations E175 Only: Weights"
+  },
+  {
+    "index": 3,
+    "title": "INTRODUCTION & E175 OPERATIONAL PHILOSOPHY",
+    "file": "ch-003.html",
+    "word_count": 368,
+    "preview": "INTRODUCTION & E175 OPERATIONAL PHILOSOPHY Golden Rules for E175 Simulator Checks 1. Fly, Navigate, Communicate — Executed in that exact priority, underpinned by disciplined, explicit PF/PM task sharing at all times. 2. Manage Automation Appropriately — Kn"
+  },
+  {
+    "index": 4,
+    "title": "PART 1 — EMBRAER 175 LIMITATIONS (E175 ONLY)",
+    "file": "ch-004.html",
+    "word_count": 1162,
+    "preview": "PART 1 — EMBRAER 175 LIMITATIONS (E175 ONLY) 1.1 Structural Weights & Configuration (E175 LR) Parameter E175 LR Limit Maximum Ramp Weight (MRW) 38,950 kg Maximum Takeoff Weight (MTOW) 38,790 kg Maximum Landing Weight (MLW) 34,000 kg Maximum Zero Fuel Weigh"
+  },
+  {
+    "index": 5,
+    "title": "PART 2 — EMBRAER 175 MEMORY ITEMS & RECALL MANEUVERS",
+    "file": "ch-005.html",
+    "word_count": 1200,
+    "preview": "PART 2 — EMBRAER 175 MEMORY ITEMS & RECALL MANEUVERS All recall items below are derived strictly from E175 QRH-3707-194 (Rev 2), AFM-1479-194 (Rev 29), and SOPM-1755-001 (Rev 32). Execute boxed/recall items expeditiously from memory, stabilize the aircraft"
+  },
+  {
+    "index": 6,
+    "title": "PART 3 — EMBRAER 175 GROUND RESETS & GROUND ABNORMAL PROCEDURES",
+    "file": "ch-006.html",
+    "word_count": 2026,
+    "preview": "PART 3 — EMBRAER 175 GROUND RESETS & GROUND ABNORMAL PROCEDURES All ground reset and ground abnormal procedures below are derived strictly from E175 QRH-3707-194 (Rev 2, Ground Resets & Normal/Abnormal Checklists), SOPM-1755-001 (Rev 32), and AFM-1479-"
+  },
+  {
+    "index": 7,
+    "title": "PART 4 — EMBRAER 175 IN-FLIGHT ABNORMAL & EMERGENCY PROCEDURES",
+    "file": "ch-007.html",
+    "word_count": 3772,
+    "preview": "PART 4 — EMBRAER 175 IN-FLIGHT ABNORMAL & EMERGENCY PROCEDURES All procedures below are derived strictly from E175 QRH-3707-194 (Rev 2), AFM-1479-194 (Rev 29), SOPM-1755-001 (Rev 32), and Star Air OM-A. Execute Memory Items first, stabilize the flight path"
+  },
+  {
+    "index": 8,
+    "title": "PART 5 — SPECIAL OPERATIONS (STAR AIR E175)",
+    "file": "ch-008.html",
+    "word_count": 2074,
+    "preview": "PART 5 — SPECIAL OPERATIONS (STAR AIR E175) Compiled strictly from Star Air Special Operations Manual (SA/SPL OPS/01 & SA/RVSM/01), AFM-1479-194 (Rev 29 — Supplements 4, 5, 6, 15), Star Air Aerodrome Operating Minima (SA/AOM/01 Iss 3), and Star Air Valid O"
+  },
+  {
+    "index": 9,
+    "title": "PART 6 — EMBRAER 175 & STAR AIR STANDARD AND ABNORMAL CALLOUTS",
+    "file": "ch-009.html",
+    "word_count": 2159,
+    "preview": "PART 6 — EMBRAER 175 & STAR AIR STANDARD AND ABNORMAL CALLOUTS Compiled strictly from Embraer SOPM-1755-001 (Rev 32), Star Air OM-A (Issue II Rev 03, Chapters 5, 17, 22, 25, 29 & 36), and QRH-3707-194 (Rev 2). Standard callouts maintain a shared mental"
+  },
+  {
+    "index": 10,
+    "title": "PART 7 — STAR AIR COMPANY SOPs (OM-A CHAPTER 17 & CHAPTER 18)",
+    "file": "ch-010.html",
+    "word_count": 1002,
+    "preview": "PART 7 — STAR AIR COMPANY SOPs (OM-A CHAPTER 17 & CHAPTER 18) Compiled strictly from Star Air Operations Manual Part A (SA/OM/01, Issue 02 Rev 03, 15 Jun 2026 — Chapters 17, 18, 25 & 31), OM-B Chapter 2, and Valid Operational Circulars (which take prec"
+  },
+  {
+    "index": 11,
+    "title": "PART 8 — E175 NORMAL PROCEDURES (VER 1.1), OPS MANUAL CONFLICT AUDIT & REVISED COCKPIT CHECKLIST",
+    "file": "ch-011.html",
+    "word_count": 3300,
+    "preview": "PART 8 — E175 NORMAL PROCEDURES (VER 1.1), OPS MANUAL CONFLICT AUDIT & REVISED COCKPIT CHECKLIST 8.1 Conflict Audit: Normal Procedures Ver 1.1 vs. Star Air Ops Manual & Revised Checklist Because Star Air OM-A, Valid OPSCs, and the DGCA-approved Cockpit"
+  }
+]

@@ -1,0 +1,155 @@
+<h1>PART 3 — EMBRAER 175 GROUND RESETS &amp; GROUND ABNORMAL PROCEDURES</h1>
+<p><em>All ground reset and ground abnormal procedures below are derived strictly from E175 QRH-3707-194 (Rev 2, Ground Resets &amp; Normal/Abnormal Checklists), SOPM-1755-001 (Rev 32), and AFM-1479-194 (Rev 29).</em></p>
+<h2 id="h1">3.1 E175 Ground Reset Philosophy &amp; Core Prerequisites</h2>
+<p class="list">• <strong>Applicability Conditions:</strong> Airplane MUST be on the ground with the Emergency/Parking Brake SET.</p>
+<p class="list">• <strong>One-Attempt Rule:</strong> Each ground reset procedure may be performed <strong>only once per flight leg</strong>. If the nuisance EICAS message or fault does not clear, report to Maintenance before dispatch.</p>
+<p class="list">• <strong>Effectivity &amp; Fault Conditions:</strong> Strictly verify the applicable aircraft effectivity (e.g., FADEC software / Primus Epic Load) and fault condition listed above each QRH procedure before executing.</p>
+<p class="list">• <strong>Multiple CBs:</strong> Unless otherwise specified, multiple CBs may be pulled/opened together and then pushed/reset together after the specified wait time.</p>
+<p class="list">• <strong>Probe / Sensor Heat Caution:</strong> Before performing any MAU or ADS reset, ensure <strong>no covers</strong> are installed on Pitot/Static/AOA probes, TAT sensors, ice detectors, or static ports — these components may heat up during reset and suffer damage.</p>
+<h2 id="h2">Core Foundation Resets (MAU Safety &amp; Airplane Power Reset)</h2>
+<table><thead>
+<tr>
+<th><p>Core Reset Procedure</p></th>
+<th><p>Exact Steps</p></th>
+<th><p>Key Cautions &amp; Notes</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td><p><strong>AIRPLANE POWER RESET (QRH GR1-12)</strong></p></td>
+<td><p>1. Hydraulic Sys 1 ELEC PUMP Knob — AUTO</p><p>2. GPU (if available) — PUSH OUT</p><p>3. Batteries 1 and 2 — OFF</p><p>4. Wait <strong>1 minute</strong> (Wait <strong>6 minutes</strong> if resetting for SPDA FAIL).</p><p>5. If airport is susceptible to GPS spoofing: accomplish GPS JAMMING/SPOOFING POWER UP (NP31-1).</p><p>6. Power up using normal procedures.</p></td>
+<td><p>Used when a complete power down / power up is required (e.g., AVNX MAU FAIL/FAULT, HYD 3 VLV FAIL, SPDA FAIL, persistent MCDU timeouts, LG TEMP EXCEEDANCE, or FMS INVALID CUSTOM DB).</p></td>
+</tr>
+<tr>
+<td><p><strong>MAU 1 / 2 / 3 SAFETY PROCEDURES (QRH GR1-9 to GR1-11)</strong></p></td>
+<td><p>1. If equipped with FADEC Pre-Mod 5.30: establish AC Power (GPU/APU) and set Engine 1 &amp; 2 START/STOP Selectors to STOP (shut down engines to avoid nuisance engine EICAS messages).</p><p>2. For MAU 3: If APU is running and MAU 3 PWR 1 - RHCBP is to be opened, set APU MASTER Selector OFF.</p><p>3. Set Hydraulic Sys 1, 2, 3A, and 3B ELEC PUMP Knobs to OFF (for MAU 3 reset).</p><p>4. Pull and reset the required MAU CB(s) per the specific fault wait time.</p><p>5. After reset, restore Hydraulic Elec Pumps (1, 2, 3B to AUTO; 3A AS REQUIRED) and APU/Engines as required.</p></td>
+<td><p>Resetting MAU 2 PWR 2 PRI may trigger RAT FAIL. Resetting MAU 3 may trigger SPOILER FAULT and A-I WING FAIL. Always verify Pitot/Static/AOA/TAT/Ice Detector covers are REMOVED.</p></td>
+</tr>
+</tbody></table>
+<h2 id="h3">3.2 High-Yield E175 Ground Resets Quick Reference</h2>
+<table><thead>
+<tr>
+<th><p>EICAS Message / Fault</p></th>
+<th><p>Reset Action (QRH Ground Resets)</p></th>
+<th><p>Wait Time &amp; Follow-Up</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td><p><strong>FLT CTRL NO DISPATCH / FLT CTRL FAULT / SPOILER FAULT / RUDDER FAULT / ELEVATOR FAULT</strong></p></td>
+<td><p>1. Ensure Hydraulic Systems 1, 2, and 3A Elec Pumps are ON.</p><p>2. Push IN affected Flight Controls Mode Button(s) (ELEVATORS, RUDDER, and/or SPOILERS).</p><p>3. Wait <strong>3 seconds</strong>, then push OUT.</p></td>
+<td><p>If FLT CTRL NO DISPATCH persists: accomplish AIRPLANE POWER RESET (GR1-12) and FLIGHT CONTROL RETURN TO SERVICE (AOM 13-60). Note: Post-Mod Load 25.7 / 27.2 does not run Hydraulic PBIT automatically.</p></td>
+</tr>
+<tr>
+<td><p><strong>BRK CONTROL FAULT</strong></p></td>
+<td><p>1. Accomplish MAU 1 Safety Procedures; pull MAU 1 PWR 1 - LHCBP (<strong>wait 3–5 sec</strong>, max 5 sec), push IN.</p><p>2. If persistent: MAU 2 Safety Procedures; pull MAU 2 PWR 2 PRI - RHCBP and MAU 2 PWR 2 SEC - RHCBP (<strong>wait 3–5 sec</strong>), push IN.</p></td>
+<td><p>Do NOT exceed 5 seconds wait time. Verify probe covers removed before MAU reset.</p></td>
+</tr>
+<tr>
+<td><p><strong>EMER BRK FAULT</strong></p></td>
+<td><p>Cycle the Emergency/Parking Brake lever 2 or 3 times.</p></td>
+<td><p>If brakes are hot, release the Emergency/Parking Brake.</p></td>
+</tr>
+<tr>
+<td><p><strong>STEER FAIL</strong></p></td>
+<td><p>Press and hold Steer DISENGAGE Switch, then press Nose Wheel Steering Handle (per QRH GR1-76).</p></td>
+<td><p>If fault persists, do not taxi/dispatch without maintenance clearance.</p></td>
+</tr>
+<tr>
+<td><p><strong>ENG TLA TRIM FAIL (with AT FAIL)</strong></p></td>
+<td><p>If displayed after shutdown: accomplish AIRPLANE POWER RESET (GR1-12), then start Engine 1 (or 2); if both messages remain, start the remaining engine. If displayed after power-up: start Engine 1 (or 2), then remaining engine if needed.</p></td>
+<td><p>Normal engine start sequence clears the TLA trim fault once engines are running.</p></td>
+</tr>
+<tr>
+<td><p><strong>BLEED 1 (2) FAIL</strong></p></td>
+<td><p>Push affected BLEED Button OUT, then PUSH IN.</p></td>
+<td><p>Applicable when displayed with &quot;CAS MSG&quot; on both PFDs, or after Ground Pneumatic Cart disconnection (BLEED 2 FAIL).</p></td>
+</tr>
+<tr>
+<td><p><strong>TRU 1 / TRU 2 / TRU ESS FAIL</strong></p></td>
+<td><p>Cycle affected TRU Switch: AUTO -&gt; OFF -&gt; AUTO.</p></td>
+<td><p>If message persists, refer to MEL / Maintenance.</p></td>
+</tr>
+<tr>
+<td><p><strong>WINDSHIELD 1 (2) HTR FAIL</strong></p></td>
+<td><p>Push Windshield Heating 1 and 2 Buttons OUT, then PUSH IN.</p></td>
+<td><p>Verify warning extinguishes.</p></td>
+</tr>
+<tr>
+<td><p><strong>FUEL DC PUMP FAIL</strong></p></td>
+<td><p>Set DC PUMP Knob ON, wait <strong>10 seconds</strong>, then return to AUTO.</p></td>
+<td><p>Confirm normal indication on Fuel Synoptic.</p></td>
+</tr>
+<tr>
+<td><p><strong>IRS 1 (2) FAIL</strong></p></td>
+<td><p>Pull both power CBs (IRS 1 PWR 1 - LHCBP &amp; IRS 1 PWR 2 - RHCBP, or IRS 2 PWR 1 - RHCBP &amp; IRS 2 PWR 2 - LHCBP), wait <strong>5 seconds</strong>, push IN.</p></td>
+<td><p>Re-align IRS after reset.</p></td>
+</tr>
+<tr>
+<td><p><strong>MCDU 1 (2) FROZEN / BLANK / TIMEOUT &amp; MFD / PFD / NAVCOM FAULT</strong></p></td>
+<td><p><strong>MCDU Timeout (FMS / RADIOS / DLK / THRUST MGT / SETUP):</strong> Press CLR until scratchpad clears -&gt; MENU -&gt; select system function key (if persistent: Airplane Power Reset).</p><p><strong>MCDU 1 / 2 Frozen:</strong> Pull MCDU 1 - LHCBP (or MCDU 2 - RHCBP), wait <strong>5 sec</strong>, push IN.</p><p><strong>PFD / MFD Fault:</strong> Pull PFD 1 - LHCBP / PFD 2 - RHCBP / MFD 1 - RHCBP / MFD 2 - LHCBP, wait <strong>5 sec</strong>, push IN.</p><p><strong>NAVCOM 1 / 2 Fail:</strong> Pull MRC 1 - LHCBP (5 sec) or MCDU Electronic CB MRC 2 (NAV).</p><p><strong>TO ENTRY INHIBITED:</strong> Accomplish MAU 2 &amp; MAU 3 Safety Procedures, reset MAU 2 (3 CBs, 5 sec) and MAU 3 (2 CBs, 5 sec).</p></td>
+<td><p>Note: For SPDA FAIL, perform Airplane Power Reset and wait <strong>6 minutes</strong> before repowering. For LG NO DISPATCH, LG NOSE DOOR OPEN, or LG WOW SYS FAIL on power-up: MAU 3 Safety Procedures + MAU 3 PWR 1 - RHCBP (5 sec); if persistent, Airplane Power Reset.</p></td>
+</tr>
+</tbody></table>
+<h2 id="h4">3.3 Engine Start Faults, Dry Motoring &amp; Tailpipe Fire (Ground)</h2>
+<table><thead>
+<tr>
+<th><p>Ground Start Malfunction</p></th>
+<th><p>Recognition / Criteria (E175)</p></th>
+<th><p>Mandatory Crew Procedure</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td><p><strong>ENGINE ABNORMAL START</strong> (Hot Start / Hung Start / No Light-Up / Low Oil Pressure / Starter Fault)</p></td>
+<td><p><strong>No Light-Up (E175):</strong> ITT does not rise within <strong>30 seconds</strong> after fuel is applied.</p><p><strong>Hot Start:</strong> ITT approaches or exceeds ground start limit (<strong>815°C</strong>).</p><p><strong>Hung Start:</strong> N1 and/or N2 fails to accelerate to stable idle (<strong>58.5% N2</strong> min).</p><p><strong>Oil Pressure:</strong> Stabilizes below <strong>25 psi</strong>.</p></td>
+<td><p>1. <strong>MEMORY ITEM:</strong> Affected Engine START/STOP Selector — <strong>STOP</strong>.</p><p>2. Monitor ITT and N2.</p><p>3. Determine if Dry Motoring is required.</p><p>4. Investigate and correct cause before another start attempt (Post-Mod SB 170-73-0007 / FADEC 5.60+: up to 2 additional start attempts permitted after an automatic hot-start abort).</p></td>
+</tr>
+<tr>
+<td><p><strong>ENGINE DRY MOTORING</strong> (QRH NAP1-9)</p></td>
+<td><p>Performed after an aborted start / no light-up to clear unburned fuel vapors or reduce ITT prior to subsequent start.</p></td>
+<td><p>1. Affected Engine Ignition Knob — <strong>OFF</strong></p><p>2. START/STOP Selector — <strong>START, then RUN</strong></p><p>3. Wait <strong>30 seconds</strong> (respect starter dry motoring limits: 1st attempt max 90 sec / 5 min cool-down; attempts 2–5 max 30 sec / 5 min cool-down; after 5 attempts, 15 min cool-down).</p><p>4. START/STOP Selector — <strong>STOP</strong></p><p>5. Ignition Knob — <strong>AUTO</strong></p></td>
+</tr>
+<tr>
+<td><p><strong>ENGINE TAILPIPE FIRE</strong> (QRH NAP1-32)</p></td>
+<td><p>Visual fire detected in tailpipe by crew or ground personnel (no EICAS fire warning).</p></td>
+<td><p>1. Affected Engine Thrust Lever — <strong>IDLE</strong></p><p>2. START/STOP Selector — <strong>STOP</strong></p><p>3. Ignition Knob — <strong>OFF</strong></p><p>4. START/STOP Selector — <strong>START, then RUN</strong> (dry motor the engine to blow out residual fuel/fire until ground crew confirms fire is out; monitor starter duty limits).</p><p>5. Notify ATC/Fire Services as required; do NOT pull engine fire handle unless an engine nacelle fire is confirmed.</p></td>
+</tr>
+<tr>
+<td><p><strong>ENG 1 (2) START VLV OPEN</strong> (QRH EAP6-8)</p></td>
+<td><p>EICAS Caution: ENG 1 (2) START VLV OPEN on ground.</p></td>
+<td><p>1. XBLEED Button — <strong>PUSH OUT</strong></p><p>2. Associated BLEED Button — <strong>PUSH OUT</strong></p><p>3. <strong>If Engine 1 affected:</strong> BLEED APU Button <strong>PUSH OUT</strong>; Engine 1 Thrust Lever <strong>IDLE</strong>; START/STOP Selector <strong>STOP</strong>.</p><p>4. <strong>If Engine 2 affected:</strong> Remove Engine Start Ground Cart; Engine 2 Thrust Lever <strong>IDLE</strong>; START/STOP Selector <strong>STOP</strong>.</p></td>
+</tr>
+</tbody></table>
+<h2 id="h5">3.4 Supplementary Ground Engine Start Procedures</h2>
+<table><thead>
+<tr>
+<th><p>Start Method</p></th>
+<th><p>Pre-Start &amp; Bleed Setup</p></th>
+<th><p>Start Execution &amp; After-Start</p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td><p><strong>ENGINE CROSSBLEED START</strong> (QRH NP11-1 / SOPM 2-63)</p></td>
+<td><p><strong>CAUTION:</strong> Do NOT accomplish a crossbleed start during pushback. Ensure area behind aircraft is clear of blast hazards.</p><p>Minimum recommended bleed pressure prior to start: <strong>40 psig minus 0.5 psig per 1,000 ft ASL</strong>.</p></td>
+<td><p>1. Smoothly advance operating engine Thrust Lever to achieve required bleed pressure on ECS Synoptic Page.</p><p>2. Accomplish normal Engine Start on receiving engine (a pressure drop during start is normal — no thrust lever adjustment needed).</p><p>3. After start: Thrust Levers AS REQUIRED.</p></td>
+</tr>
+<tr>
+<td><p><strong>ENGINE GROUND PNEUMATIC (CART) START</strong> (QRH NP12-1 / SOPM 2-65)</p></td>
+<td><p>Recommended to start <strong>RH Engine (Eng 2) first</strong>, then crossbleed start LH Engine (Eng 1).</p><p><strong>Before connecting cart (prevent pack contamination):</strong></p><p> - BLEED 1, BLEED 2, BLEED APU (if applicable) — <strong>PUSH OUT</strong></p><p> - PACK 1 &amp; PACK 2 — <strong>PUSH OUT</strong></p><p> - Connect Ground Cart (hot air must NOT exceed <strong>100°C</strong>).</p><p>Check ECS Synoptic bleed pressure: Sea Level <strong>33–40 psig</strong> by OAT (e.g., <strong>37 psig</strong> at 0°C, <strong>35 psig</strong> at 20°C, <strong>34 psig</strong> at 40°C), minus <strong>0.5 psig</strong> per 1,000 ft ASL.</p></td>
+<td><p>1. Accomplish Engine Start (expect slightly higher ITT).</p><p>2. Disconnect Ground Cart.</p><p>3. BLEED 1, BLEED 2, BLEED APU (if applicable), PACK 1, PACK 2 — <strong>PUSH IN</strong>.</p><p>4. If BLEED 2 FAIL displays after cart disconnect: cycle BLEED 2 Button OUT then IN.</p></td>
+</tr>
+<tr>
+<td><p><strong>ENGINE BATTERY START</strong> (QRH NP13-1)</p></td>
+<td><p>Used when batteries are the only electrical source with an external pneumatic cart or APU bleed.</p><p>BATT 1 ON, BATT 2 AUTO (check voltage); HYD 1 &amp; 2 ENG PUMP SHUTOFF <strong>PUSH IN</strong>; HYD 1, 2, 3A, 3B ELEC PUMPS <strong>OFF</strong>; BLEED 1/2/APU &amp; PACK 1/2 <strong>PUSH OUT</strong>; check bleed pressure on STATUS Synoptic Page.</p><p>Note: If APU is OFF and starting Engine 1 first, set XFEED to LOW 1 (expect FUEL XFEED FAIL until AC power online; set XFEED OFF after start).</p></td>
+<td><p>1. Ignition AUTO, Red Beacon ON, Accomplish Engine Start.</p><p>2. Disconnect Ground Cart (if used).</p><p>3. After electrical PBIT completes: BLEED 1/2/APU &amp; PACK 1/2 <strong>PUSH IN</strong>; HYD 1 &amp; 2 ENG PUMP SHUTOFF <strong>PUSH OUT</strong>; HYD 1/2/3B ELEC PUMPS <strong>AUTO</strong>, HYD 3A <strong>ON</strong>.</p></td>
+</tr>
+</tbody></table>
+<h2 id="h6">3.5 Rejected Takeoff (RTO) — Decision Criteria &amp; Execution</h2>
+<p class="list">• <strong>Decision Regimes:</strong></p>
+<p class="list" style="margin-left:2em">• <strong>Low Speed (below 80 kt):</strong> Reject for any significant malfunction, EICAS warning/caution, or unsafe condition affecting flight safety.</p>
+<p class="list" style="margin-left:2em">• <strong>High Speed (80 kt to V1):</strong> Reject ONLY for severe, flight-critical events: <strong>Engine failure (loss of thrust), Fire or fire warning, Severe structural/aircraft damage, Predictive/Reactive Windshear, or inability to fly safely.</strong> <em>(SOPM explicitly recommends continuing the takeoff for a tire burst at high energy speeds.)</em></p>
+<p class="list" style="margin-left:2em">• <strong>At or Above V1:</strong> <strong>GO.</strong> Continue the takeoff; stopping within the remaining runway length is not assured.</p>
+<p class="list">• <strong>Immediate Execution (LSP / RSP):</strong></p>
+<p class="list" style="margin-left:2em">• <strong>LSP (Captain):</strong> Calls <strong>&quot;REJECT&quot;</strong>, immediately retards Thrust Levers to <strong>IDLE</strong>, disconnects Autothrottle, applies/verifies <strong>Maximum Braking</strong> (Autobrake RTO engages automatically on idle), and applies <strong>Reverse Thrust</strong> as required (smoothly back to idle at 60 kt).</p>
+<p class="list" style="margin-left:2em">• <strong>RSP (FO):</strong> Monitors deceleration and spoilers/autobrake, verifies reverse status, cancels aural warnings, calls <strong>&quot;SIXTY KNOTS&quot;</strong>, and advises ATC of the rejected takeoff.</p>
+<p class="list">• <strong>Once Stopped:</strong></p>
+<p class="list" style="margin-left:2em">• LSP sets <strong>Emergency/Parking Brake ON</strong>, makes PA: <strong>&quot;ATTENTION CREW, WAIT FOR INSTRUCTIONS&quot;</strong>, and calls for the applicable QRH checklist (e.g., Engine Fire) or <strong>Emergency Evacuation (NAP1-8)</strong>.</p>
+<p class="list" style="margin-left:2em">• <strong>Brake Energy &amp; Cooling:</strong> Monitor Brake Temperature on the Status/Flight Control synoptic; after a high-energy RTO, do not retract gear immediately if taking off again, check brake cooling schedule, and remain alert for fuse plug melt/tire deflation or brake fire.</p>

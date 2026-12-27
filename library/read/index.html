@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Reader — Open Digital Library</title>
+<meta name="description" content="Read books by Dr Satinder Singh Malik online with chapter navigation, bookmarks, reading themes, fullscreen, and native browser voice narration.">
+<meta name="theme-color" content="#E2F2FC">
+<link rel="icon" href="../../favicon.ico?v=20261206g" sizes="any">
+<link rel="icon" href="../../favicon-48x48.png?v=20261206g" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=20261206g">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N2K72DXR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+  :root {
+    --r-bg: #E2F2FC; --r-bg-soft: #D1E9F8; --r-surface: #F7FBFE;
+    --r-text: #0D2238; --r-muted: #2B4865;
+    --r-line: rgba(11, 61, 107, 0.16); --r-accent: #0B3D6B; --r-on-accent: #FFFFFF;
+    --r-font: 'Literata', 'Noto Serif Devanagari', Georgia, serif;
+    --r-size: 18px; --r-lh: 1.75; --r-width: 46rem;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");
+  }
+  [data-reader-theme="dark"] {
+    --r-bg: #071B30; --r-bg-soft: #0C2642; --r-surface: #103052;
+    --r-text: #FFFFFF; --r-muted: #B8E2FF;
+    --r-line: rgba(135, 206, 250, 0.22); --r-accent: #87CEFA; --r-on-accent: #071B30;
+  }
+  [data-reader-theme="sepia"] {
+    --r-bg: #EFE5D1; --r-bg-soft: #E6D8BE; --r-surface: #F7F0E2;
+    --r-text: #3A2E20; --r-muted: #6C5A46;
+    --r-line: rgba(58, 46, 32, 0.16); --r-accent: #7A542E; --r-on-accent: #FFFFFF;
+  }
+  [data-reader-theme="paper"] {
+    --r-bg: #FAFAFA; --r-bg-soft: #F0F0F0; --r-surface: #FFFFFF;
+    --r-text: #1E242B; --r-muted: #525E6B;
+    --r-line: rgba(0, 0, 0, 0.12); --r-accent: #0B3D6B; --r-on-accent: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--r-text);
+    background-color: var(--r-bg);
+    background-image: var(--grain), linear-gradient(155deg, var(--r-bg) 0%, var(--r-bg-soft) 50%, var(--r-bg) 100%);
+    background-attachment: fixed, fixed;
+    font-family: 'Source Sans 3', system-ui, sans-serif;
+    display: flex; flex-direction: column; min-height: 100vh;
+  }
+  .r-bar {
+    position: sticky; top: 0; z-index: 30;
+    display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;
+    padding: 0.55rem 0.9rem; background: var(--r-surface); border-bottom: 1px solid var(--r-line);
+  }
+  .r-left, .r-right { display: flex; align-items: center; gap: 0.42rem; flex-wrap: wrap; }
+  .r-title { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; font-size: 0.94rem; margin-left: 0.25rem; }
+  .r-btn {
+    padding: 0.35rem 0.68rem; border-radius: 7px; border: 1px solid var(--r-line);
+    background: var(--r-bg); color: var(--r-text); font-family: inherit; font-size: 0.82rem;
+    font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;
+  }
+  .r-btn:hover, .r-btn.active { background: var(--r-accent); color: var(--r-on-accent); border-color: var(--r-accent); }
+  .r-select {
+    padding: 0.33rem 0.5rem; border-radius: 7px; border: 1px solid var(--r-line);
+    background: var(--r-bg); color: var(--r-text); font-family: inherit; font-size: 0.82rem; max-width: 11rem;
+  }
+  .r-shell { display: flex; flex: 1; position: relative; }
+  .r-sidebar {
+    width: 18.5rem; max-width: 85vw; background: var(--r-surface); border-right: 1px solid var(--r-line);
+    padding: 1rem; overflow-y: auto; max-height: calc(100vh - 3.4rem); position: sticky; top: 3.4rem;
+  }
+  .r-sidebar.hidden { display: none; }
+  @media (max-width: 56rem) {
+    .r-sidebar { position: fixed; left: 0; top: 3.4rem; bottom: 0; z-index: 25; box-shadow: 0 12px 36px rgba(0,0,0,0.35); }
+  }
+  .r-sidebar h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--r-muted); margin: 0 0 0.5rem; }
+  .toc-list { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; gap: 0.2rem; }
+  .toc-btn {
+    width: 100%; text-align: left; padding: 0.42rem 0.55rem; border-radius: 6px; border: 0;
+    background: transparent; color: var(--r-text); font-family: inherit; font-size: 0.84rem; cursor: pointer;
+  }
+  .toc-btn:hover { background: var(--r-bg); }
+  .toc-btn.active { background: var(--r-accent); color: var(--r-on-accent); font-weight: 700; }
+
+  .r-main { flex: 1; padding: clamp(1.1rem, 2.5vw, 2.2rem) 1rem 3.5rem; display: flex; flex-direction: column; align-items: center; }
+  .r-article {
+    width: min(100%, var(--r-width)); background: var(--r-surface);
+    padding: clamp(1.25rem, 3vw, 2.4rem); border-radius: 10px; border: 1px solid var(--r-line);
+    font-family: var(--r-font); font-size: var(--r-size); line-height: var(--r-lh);
+    overflow-wrap: anywhere; box-shadow: 0 4px 20px rgba(7, 27, 48, 0.08);
+  }
+  .r-article h1, .r-article h2, .r-article h3 {
+    font-family: 'Libre Baskerville', 'Noto Serif Devanagari', Georgia, serif;
+    line-height: 1.3; margin-top: 1.2em; margin-bottom: 0.5em;
+  }
+  .r-article p { margin: 0 0 1em; }
+  .r-article.paginated { max-height: 70vh; overflow-x: auto; column-width: var(--r-width); column-gap: 3rem; }
+  .r-nav {
+    width: min(100%, var(--r-width)); margin-top: 1.4rem; padding-top: 1rem;
+    border-top: 1px solid var(--r-line); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+  }
+  .r-progress { font-size: 0.84rem; color: var(--r-muted); font-weight: 600; }
+
+  /* Read-Only PDF.js Canvas Viewer */
+  .pdf-stage {
+    width: min(100%, 64rem); display: flex; flex-direction: column; align-items: center; gap: 0.85rem;
+  }
+  .pdf-controls {
+    display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; justify-content: center;
+    background: var(--r-surface); padding: 0.5rem 0.85rem; border-radius: 8px; border: 1px solid var(--r-line);
+  }
+  .pdf-canvas-wrap {
+    max-width: 100%; overflow: auto; border-radius: 8px; border: 1px solid var(--r-line);
+    background: #fff; box-shadow: 0 8px 28px rgba(7, 27, 48, 0.16);
+    user-select: none; -webkit-user-select: none;
+  }
+  .pdf-canvas-wrap canvas { display: block; max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+
+<header class="r-bar">
+  <div class="r-left">
+    <a class="r-btn" href="../index.html">← Library</a>
+    <button type="button" class="r-btn" id="toc-toggle" aria-expanded="true">Contents</button>
+    <span class="r-title" id="book-title">Loading…</span>
+  </div>
+  <div class="r-right">
+    <button type="button" class="r-btn" id="mode-html" style="display:none;">Chapters</button>
+    <button type="button" class="r-btn" id="mode-pdf" style="display:none;">PDF View</button>
+    <button type="button" class="r-btn" id="bm-add" title="Bookmark this section">Bookmark</button>
+
+    <!-- Native Browser Voice Controls -->
+    <button type="button" class="r-btn" id="tts-play" title="Read aloud using browser voice">🔊 Listen</button>
+    <button type="button" class="r-btn" id="tts-stop" style="display:none;" title="Stop voice">⏹ Stop</button>
+    <select id="tts-voice" class="r-select" aria-label="Voice selection" title="Select browser voice"></select>
+    <select id="tts-rate" class="r-select" aria-label="Voice speed" title="Voice speed">
+      <option value="0.85">0.85x</option>
+      <option value="1" selected>1.0x</option>
+      <option value="1.2">1.2x</option>
+      <option value="1.4">1.4x</option>
+    </select>
+
+    <select id="r-theme" class="r-select" aria-label="Reading theme">
+      <option value="light">Day (Sky Blue)</option>
+      <option value="dark">Night (Dark Blue)</option>
+      <option value="sepia">Sepia</option>
+      <option value="paper">Paper White</option>
+    </select>
+    <select id="r-font" class="r-select" aria-label="Reading font">
+      <option value="'Literata', 'Noto Serif Devanagari', Georgia, serif">Literata (Serif)</option>
+      <option value="'Source Sans 3', 'Noto Sans Devanagari', sans-serif">Source Sans</option>
+      <option value="'Noto Serif Devanagari', 'Literata', serif">Devanagari Serif</option>
+    </select>
+    <button type="button" class="r-btn" id="font-dec" aria-label="Decrease font size">A-</button>
+    <button type="button" class="r-btn" id="font-inc" aria-label="Increase font size">A+</button>
+    <select id="r-width" class="r-select" aria-label="Reading width">
+      <option value="38rem">Narrow</option>
+      <option value="46rem" selected>Medium</option>
+      <option value="58rem">Wide</option>
+    </select>
+    <button type="button" class="r-btn" id="page-mode" title="Toggle paginated or scroll reading">Scroll</button>
+    <button type="button" class="r-btn" id="fs-btn" aria-label="Toggle fullscreen">⛶ Fullscreen</button>
+  </div>
+</header>
+
+<div class="r-shell">
+  <aside class="r-sidebar" id="r-sidebar" aria-label="Book navigation">
+    <input id="inbook-q" class="r-select" type="search" placeholder="Search in this book…" style="width:100%;max-width:none;margin-bottom:0.8rem;" aria-label="Search in book">
+    <div id="inbook-results" style="margin-bottom:1rem;font-size:0.82rem;"></div>
+    <h2>Chapters</h2>
+    <ul class="toc-list" id="toc-list"></ul>
+    <h2>Bookmarks</h2>
+    <ul class="toc-list" id="bm-list"></ul>
+  </aside>
+
+  <main class="r-main" id="r-main">
+    <article class="r-article" id="r-article"><p>Loading…</p></article>
+
+    <div class="pdf-stage" id="pdf-stage" style="display:none;">
+      <div class="pdf-controls">
+        <button type="button" class="r-btn" id="pdf-prev">← Prev Page</button>
+        <span class="r-progress" id="pdf-page-info">Page 1 / 1</span>
+        <button type="button" class="r-btn" id="pdf-next">Next Page →</button>
+        <button type="button" class="r-btn" id="pdf-zout">Zoom -</button>
+        <button type="button" class="r-btn" id="pdf-zin">Zoom +</button>
+        <span style="font-size:.76rem;color:var(--r-muted);">Read-Only View</span>
+      </div>
+      <div class="pdf-canvas-wrap" oncontextmenu="return false;">
+        <canvas id="pdf-canvas"></canvas>
+      </div>
+    </div>
+
+    <nav class="r-nav" id="r-nav" aria-label="Chapter navigation">
+      <button type="button" class="r-btn" id="prev-ch">← Previous</button>
+      <span class="r-progress" id="r-progress"></span>
+      <button type="button" class="r-btn" id="next-ch">Next →</button>
+    </nav>
+  </main>
+</div>
+
+<script type="module">
+  import * as pdfjsLib from '../../assets/js/pdfjs/pdf.min.mjs';
+  pdfjsLib.GlobalWorkerOptions.workerSrc = '../../assets/js/pdfjs/pdf.worker.min.mjs';
+  window.__pdfjsLib = pdfjsLib;
+</script>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var slug = params.get('slug') || 'beyond-common-sense';
+  var viewMode = params.get('mode') || 'html';
+  var root = document.documentElement;
+  var sidebar = document.getElementById('r-sidebar');
+  var article = document.getElementById('r-article');
+  var pdfStage = document.getElementById('pdf-stage');
+  var pdfCanvas = document.getElementById('pdf-canvas');
+  var navBar = document.getElementById('r-nav');
+  var tocList = document.getElementById('toc-list');
+  var bmList = document.getElementById('bm-list');
+  var progressEl = document.getElementById('r-progress');
+
+  var book = null, chapters = [], currentCh = 0;
+  var pdfDoc = null, pdfPage = 1, pdfScale = 1.35, pdfRendering = false;
+
+  // Default to light mode unless user explicitly saved dark
+  var siteTheme = 'light';
+  try {
+    if (localStorage.getItem('mtg-theme') === 'dark') siteTheme = 'dark';
+  } catch (e) {}
+
+  var prefs = { theme: siteTheme, font: "'Literata', 'Noto Serif Devanagari', Georgia, serif", size: 18, width: '46rem', paginated: false };
+  try {
+    var saved = JSON.parse(localStorage.getItem('stork-reader-prefs') || 'null');
+    if (saved) Object.assign(prefs, saved);
+  } catch (e) {}
+
+  function applyPrefs() {
+    root.setAttribute('data-reader-theme', prefs.theme);
+    root.style.setProperty('--r-font', prefs.font);
+    root.style.setProperty('--r-size', prefs.size + 'px');
+    root.style.setProperty('--r-width', prefs.width);
+    document.getElementById('r-theme').value = prefs.theme;
+    document.getElementById('r-font').value = prefs.font;
+    document.getElementById('r-width').value = prefs.width;
+    article.classList.toggle('paginated', !!prefs.paginated);
+    document.getElementById('page-mode').textContent = prefs.paginated ? 'Paginated' : 'Scroll';
+    try { localStorage.setItem('stork-reader-prefs', JSON.stringify(prefs)); } catch (e) {}
+  }
+  applyPrefs();
+
+  document.getElementById('r-theme').addEventListener('change', function (e) { prefs.theme = e.target.value; applyPrefs(); });
+  document.getElementById('r-font').addEventListener('change', function (e) { prefs.font = e.target.value; applyPrefs(); });
+  document.getElementById('r-width').addEventListener('change', function (e) { prefs.width = e.target.value; applyPrefs(); });
+  document.getElementById('font-inc').addEventListener('click', function () { prefs.size = Math.min(28, prefs.size + 2); applyPrefs(); });
+  document.getElementById('font-dec').addEventListener('click', function () { prefs.size = Math.max(14, prefs.size - 2); applyPrefs(); });
+  document.getElementById('page-mode').addEventListener('click', function () { prefs.paginated = !prefs.paginated; applyPrefs(); });
+  document.getElementById('toc-toggle').addEventListener('click', function () {
+    sidebar.classList.toggle('hidden');
+    this.setAttribute('aria-expanded', !sidebar.classList.contains('hidden'));
+  });
+  document.getElementById('fs-btn').addEventListener('click', function () {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(function () {});
+    else document.exitFullscreen();
+  });
+
+  // ── Native Browser Voice Generation (SpeechSynthesis) ──
+  var synth = window.speechSynthesis;
+  var voiceSelect = document.getElementById('tts-voice');
+  var rateSelect = document.getElementById('tts-rate');
+  var ttsPlayBtn = document.getElementById('tts-play');
+  var ttsStopBtn = document.getElementById('tts-stop');
+  var voices = [];
+
+  function populateVoices() {
+    if (!synth) return;
+    voices = synth.getVoices();
+    if (!voices.length) return;
+    var langPref = (book && book.language === 'hi') ? 'hi' : 'en';
+    voiceSelect.innerHTML = voices.map(function (v, idx) {
+      return '<option value="' + idx + '">' + v.name + ' (' + v.lang + ')</option>';
+    }).join('');
+    var bestIdx = voices.findIndex(function (v) { return v.lang.toLowerCase().startsWith(langPref); });
+    if (bestIdx >= 0) voiceSelect.value = String(bestIdx);
+  }
+  if (synth) {
+    populateVoices();
+    if (typeof synth.onvoiceschanged !== 'undefined') synth.onvoiceschanged = populateVoices;
+  } else {
+    ttsPlayBtn.style.display = 'none';
+    voiceSelect.style.display = 'none';
+    rateSelect.style.display = 'none';
+  }
+
+  function stopVoice() {
+    if (synth) synth.cancel();
+    ttsPlayBtn.textContent = '🔊 Listen';
+    ttsStopBtn.style.display = 'none';
+  }
+
+  ttsStopBtn.addEventListener('click', stopVoice);
+  ttsPlayBtn.addEventListener('click', function () {
+    if (!synth) return;
+    if (synth.speaking && !synth.paused) {
+      synth.pause();
+      ttsPlayBtn.textContent = '▶ Resume';
+      return;
+    }
+    if (synth.paused) {
+      synth.resume();
+      ttsPlayBtn.textContent = '⏸ Pause';
+      return;
+    }
+    var text = (viewMode === 'pdf')
+      ? 'Voice narration is available in Chapter reading mode.'
+      : (article.innerText || '').trim();
+    if (!text) return;
+    synth.cancel();
+    // Chunk into manageable utterances (~1800 chars) so long chapters never cut off
+    var chunks = text.match(/[^.!?\n]+[.!?\n]*/g) || [text];
+    var grouped = [], buf = '';
+    chunks.forEach(function (c) {
+      if ((buf + c).length > 1500) { grouped.push(buf); buf = c; }
+      else buf += c;
+    });
+    if (buf) grouped.push(buf);
+
+    var selectedVoice = voices[parseInt(voiceSelect.value, 10)] || null;
+    var rate = parseFloat(rateSelect.value) || 1;
+    grouped.forEach(function (chunk, i) {
+      var u = new SpeechSynthesisUtterance(chunk);
+      if (selectedVoice) u.voice = selectedVoice;
+      u.rate = rate;
+      if (i === grouped.length - 1) {
+        u.onend = function () { stopVoice(); };
+      }
+      synth.speak(u);
+    });
+    ttsPlayBtn.textContent = '⏸ Pause';
+    ttsStopBtn.style.display = '';
+  });
+  window.addEventListener('beforeunload', stopVoice);
+
+  // ── Bookmarks ──
+  function getBookmarks() {
+    try { return JSON.parse(localStorage.getItem('stork-bm-' + slug) || '[]'); } catch (e) { return []; }
+  }
+  function renderBookmarks() {
+    var bms = getBookmarks();
+    bmList.innerHTML = bms.length
+      ? bms.map(function (b) {
+          return '<li><button type="button" class="toc-btn" data-bm="' + b.ch + '">' + b.title + '</button></li>';
+        }).join('')
+      : '<li style="font-size:.82rem;color:var(--r-muted);padding:.3rem .6rem;">No bookmarks yet</li>';
+    bmList.querySelectorAll('[data-bm]').forEach(function (btn) {
+      btn.addEventListener('click', function () { loadChapter(parseInt(btn.dataset.bm, 10)); });
+    });
+  }
+  document.getElementById('bm-add').addEventListener('click', function () {
+    if (!chapters.length) return;
+    var bms = getBookmarks();
+    var ch = chapters[currentCh];
+    if (!bms.some(function (x) { return x.ch === currentCh; })) {
+      bms.push({ ch: currentCh, title: ch.title });
+      try { localStorage.setItem('stork-bm-' + slug, JSON.stringify(bms)); } catch (e) {}
+      renderBookmarks();
+    }
+  });
+
+  // ── Read-Only PDF.js Canvas Rendering ──
+  function renderPdfPage(num) {
+    if (!pdfDoc || pdfRendering) return;
+    pdfRendering = true;
+    pdfPage = Math.max(1, Math.min(pdfDoc.numPages, num));
+    document.getElementById('pdf-page-info').textContent = 'Page ' + pdfPage + ' / ' + pdfDoc.numPages;
+    pdfDoc.getPage(pdfPage).then(function (page) {
+      var vp = page.getViewport({ scale: pdfScale });
+      pdfCanvas.height = vp.height;
+      pdfCanvas.width = vp.width;
+      return page.render({ canvasContext: pdfCanvas.getContext('2d'), viewport: vp }).promise;
+    }).finally(function () {
+      pdfRendering = false;
+    });
+  }
+  function loadPdf(url) {
+    var waitLib = function () {
+      if (!window.__pdfjsLib) { setTimeout(waitLib, 100); return; }
+      document.getElementById('pdf-page-info').textContent = 'Loading PDF…';
+      window.__pdfjsLib.getDocument(url).promise.then(function (doc) {
+        pdfDoc = doc;
+        renderPdfPage(1);
+      });
+    };
+    waitLib();
+  }
+  document.getElementById('pdf-prev').addEventListener('click', function () { renderPdfPage(pdfPage - 1); });
+  document.getElementById('pdf-next').addEventListener('click', function () { renderPdfPage(pdfPage + 1); });
+  document.getElementById('pdf-zin').addEventListener('click', function () { pdfScale = Math.min(2.6, pdfScale + 0.2); renderPdfPage(pdfPage); });
+  document.getElementById('pdf-zout').addEventListener('click', function () { pdfScale = Math.max(0.7, pdfScale - 0.2); renderPdfPage(pdfPage); });
+
+  function setMode(mode) {
+    stopVoice();
+    viewMode = mode;
+    if (mode === 'pdf' && book && book.pdf) {
+      article.style.display = 'none';
+      navBar.style.display = 'none';
+      pdfStage.style.display = 'flex';
+      document.getElementById('mode-pdf').classList.add('active');
+      document.getElementById('mode-html').classList.remove('active');
+      if (!pdfDoc) loadPdf('../../' + book.pdf + (book.slug === 'ime-cosmos-edition-3' ? '?v=31' : ''));
+    } else {
+      pdfStage.style.display = 'none';
+      article.style.display = 'block';
+      navBar.style.display = 'flex';
+      document.getElementById('mode-html').classList.add('active');
+      document.getElementById('mode-pdf').classList.remove('active');
+    }
+  }
+
+  function loadChapter(idx) {
+    if (!chapters.length) return;
+    stopVoice();
+    currentCh = Math.max(0, Math.min(chapters.length - 1, idx));
+    var ch = chapters[currentCh];
+    setMode('html');
+    fetch('../../' + book.chapters_dir + '/' + ch.file)
+      .then(function (r) { return r.text(); })
+      .then(function (html) {
+        article.innerHTML = html;
+        if (book.language === 'hi') article.setAttribute('lang', 'hi');
+        window.scrollTo(0, 0);
+        progressEl.textContent = 'Section ' + (currentCh + 1) + ' of ' + chapters.length + ' (' + Math.round(((currentCh + 1) / chapters.length) * 100) + '%)';
+        tocList.querySelectorAll('.toc-btn').forEach(function (b, i) { b.classList.toggle('active', i === currentCh); });
+        try {
+          localStorage.setItem('stork-progress-' + slug, String(currentCh));
+          localStorage.setItem('stork-last-read', JSON.stringify({ slug: slug, title: book.title, chapterTitle: ch.title }));
+        } catch (e) {}
+      });
+  }
+
+  document.getElementById('prev-ch').addEventListener('click', function () { loadChapter(currentCh - 1); });
+  document.getElementById('next-ch').addEventListener('click', function () { loadChapter(currentCh + 1); });
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if (viewMode === 'pdf') {
+      if (e.key === 'ArrowLeft') renderPdfPage(pdfPage - 1);
+      if (e.key === 'ArrowRight') renderPdfPage(pdfPage + 1);
+    } else {
+      if (e.key === 'ArrowLeft') loadChapter(currentCh - 1);
+      if (e.key === 'ArrowRight') loadChapter(currentCh + 1);
+    }
+  });
+
+  document.getElementById('inbook-q').addEventListener('input', function () {
+    var q = this.value.trim().toLowerCase();
+    var resEl = document.getElementById('inbook-results');
+    if (q.length < 2) { resEl.innerHTML = ''; return; }
+    var hits = chapters.filter(function (c) {
+      return (c.title + ' ' + c.preview).toLowerCase().includes(q);
+    }).slice(0, 8);
+    resEl.innerHTML = hits.length
+      ? hits.map(function (c) { return '<button type="button" class="toc-btn" data-jump="' + (c.index - 1) + '">→ ' + c.title + '</button>'; }).join('')
+      : '<span style="color:var(--r-muted);">No matching sections</span>';
+    resEl.querySelectorAll('[data-jump]').forEach(function (b) {
+      b.addEventListener('click', function () { loadChapter(parseInt(b.dataset.jump, 10)); });
+    });
+  });
+
+  fetch('../../content/books/catalog.json?v=20261215b')
+    .then(function (r) { return r.json(); })
+    .then(function (list) {
+      book = list.find(function (b) { return b.slug === slug; }) || list[0];
+      document.title = book.title + ' — The Stork Open Library';
+      document.getElementById('book-title').textContent = book.title;
+      populateVoices();
+      if (book.pdf) {
+        document.getElementById('mode-pdf').style.display = '';
+        document.getElementById('mode-pdf').addEventListener('click', function () { setMode('pdf'); });
+      }
+      if (book.chapters_dir) {
+        document.getElementById('mode-html').style.display = '';
+        document.getElementById('mode-html').addEventListener('click', function () { setMode('html'); });
+        return fetch('../../' + book.chapters_dir + '/index.json')
+          .then(function (r) { return r.json(); })
+          .then(function (chs) {
+            chapters = chs;
+            tocList.innerHTML = chapters.map(function (c, i) {
+              return '<li><button type="button" class="toc-btn" data-ch="' + i + '">' + c.title + '</button></li>';
+            }).join('');
+            tocList.querySelectorAll('[data-ch]').forEach(function (b) {
+              b.addEventListener('click', function () { loadChapter(parseInt(b.dataset.ch, 10)); });
+            });
+            renderBookmarks();
+            var savedCh = 0;
+            try { savedCh = parseInt(localStorage.getItem('stork-progress-' + slug) || '0', 10) || 0; } catch (e) {}
+            if (viewMode === 'pdf' && book.pdf) setMode('pdf');
+            else loadChapter(savedCh);
+          });
+      } else if (book.pdf) {
+        setMode('pdf');
+      } else {
+        article.innerHTML = '<h2>' + book.title + '</h2><p>' + book.description + '</p>';
+      }
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,2037 @@
+{
+  "generated_at": "2026-12-15T00:37:52+00:00",
+  "framework": "IME Cosmos (Info-Magneto-Electrostatic Framework) — Edition 3.1",
+  "author": "Dr. Satinder Singh Malik",
+  "orcid": "0000-0002-6743-2102",
+  "license": "CC BY 4.0",
+  "stats": {
+    "published_papers": 1,
+    "postulates": 36,
+    "constraints_met": 54,
+    "total_constraints": 76,
+    "total_unique_equations": 2456
+  },
+  "top_concepts": [
+    {
+      "concept": "Alexei Alexeyevich Abrikosov",
+      "documents": 1
+    },
+    {
+      "concept": "Alfred Kastler",
+      "documents": 1
+    },
+    {
+      "concept": "Blue Marble",
+      "documents": 1
+    },
+    {
+      "concept": "California Institute",
+      "documents": 1
+    },
+    {
+      "concept": "Conjecture Critical",
+      "documents": 1
+    },
+    {
+      "concept": "David Mattingly",
+      "documents": 1
+    },
+    {
+      "concept": "Don Misener",
+      "documents": 1
+    },
+    {
+      "concept": "Electrostatic Framework",
+      "documents": 1
+    },
+    {
+      "concept": "Energy The",
+      "documents": 1
+    },
+    {
+      "concept": "Giuseppe Piazzi",
+      "documents": 1
+    },
+    {
+      "concept": "Great Debate",
+      "documents": 1
+    },
+    {
+      "concept": "Ilya Frank",
+      "documents": 1
+    },
+    {
+      "concept": "In September",
+      "documents": 1
+    },
+    {
+      "concept": "Le Sage",
+      "documents": 1
+    },
+    {
+      "concept": "Munshiram Manoharlal",
+      "documents": 1
+    },
+    {
+      "concept": "Peter Goldreich",
+      "documents": 1
+    },
+    {
+      "concept": "Refined The",
+      "documents": 1
+    },
+    {
+      "concept": "Zur Quantenmechanik",
+      "documents": 1
+    }
+  ],
+  "postulates": [
+    {
+      "number": 1,
+      "title": "Observation reveals the manifestations of an underlying medium",
+      "group_section": "F.2 The cosmos and its physical ontology",
+      "in_plain_words": "What is seen, the matter, the light and the motions of the world, is the visible behaviour of something that is not seen directly: a medium that fills space.",
+      "ime_cosmos": "Formed matter, radiation, motions and interactions are manifestations of one substrate. Physics seeks the account of that substrate, by observation and measurement, mathematics, causal reasoning, comparison across scales and philosophical interpretation, and the interpretation supplies hypotheses that experiment can test.",
+      "standard_physics": "The received theories describe observations with fields and the geometry of spacetime, and treat the question of a substrate beneath them as outside physics.",
+      "logic_and_evidence": "A finite speed of light, a vacuum with measurable responses (its permittivity and permeability), the Casimir force and the Lamb shift all show that empty space has physical properties. A thing with properties is a physical thing, and its account belongs to physics.",
+      "standing": "[Interpretive], as the method of the framework. Prologue; Chapter 1.",
+      "chapters": "Prologue; Chapter 1"
+    },
+    {
+      "number": 2,
+      "title": "One plenum underlies matter and physical processes",
+      "group_section": "F.2 The cosmos and its physical ontology",
+      "in_plain_words": "Space is filled by one continuous medium, the celestial plenum. Everything else is made of it or happens in it.",
+      "ime_cosmos": "Particles and radiation are configurations or excitations of the plenum, and forces are its interactions. The plenum does not brake the planets (Postulate 35).",
+      "standard_physics": "Space is spacetime, a geometry, populated by quantum fields; the vacuum has properties but no state of motion and no material substance.",
+      "logic_and_evidence": "The properties that standard physics already grants the vacuum, its electric and magnetic constants, its zero-point energy and its fields, are the properties of a medium. The IME draws the conclusion that standard physics stops short of: the medium is real and can move.",
+      "standing": "[Conjecture], foundational. Chapters 1 and 8.",
+      "chapters": "Chapters 1 and 8"
+    },
+    {
+      "number": 3,
+      "title": "The plenum has three coexisting attributes",
+      "group_section": "F.2 The cosmos and its physical ontology",
+      "in_plain_words": "The one medium does three kinds of work: it keeps order and number, it turns and spins, and it forms matter and carries light.",
+      "ime_cosmos": "The informational attribute, I, supplies geometry, quanta, number, measure and the order of events. The magnetic attribute, M, supplies spin, rotation, magnetic moments and induction. The electrostatic attribute, E, supplies formation, rest energy, charge, the interaction at the boundaries of electrons through which matter has weight, and the carriage of light. The three coexist everywhere, in proportions that differ from place to place.",
+      "standard_physics": "Electric and magnetic fields are two aspects of one electromagnetic field; information is not counted among the constituents of nature.",
+      "logic_and_evidence": "Each attribute answers to its own family of quanta: the quanta of charge and formation, the quanta of spin and circulation ( h/2 , h/m , h/e ), and the integers of counting. Three families of quanta point to three attributes.",
+      "standing": "[Conjecture]. Chapters 1, 4 and 16.",
+      "chapters": "Chapters 1, 4 and 16"
+    },
+    {
+      "number": 4,
+      "title": "The cosmos operates on three physical levels",
+      "group_section": "F.2 The cosmos and its physical ontology",
+      "in_plain_words": "There are three levels: the large systems nested inside one another, the smallest cell of space, and the smooth interior of that cell.",
+      "ime_cosmos": "The fractal level is the nesting of systems, from the cosmos and the galaxies to the stars and the planets. The quantum level is that of the elementary cell. The energetic level is the continuum inside the cell, where the three attributes interact. Each level does its work in its own way: the whirlpool of a star lives in the electrostatic layer, while the circulation about a nucleus is the magnetic layer acting on the electrostatic (Postulate 16).",
+      "standard_physics": "Physics works at many scales, but space is continuous at every scale and has neither a floor nor a nested hierarchy of systems built into it.",
+      "logic_and_evidence": "Galaxies cluster hierarchically, with a correlation dimension near 1.2 below a few megaparsecs, and become uniform above about 100 megaparsecs: a fractal with a ceiling, as the framework proposes (Chapter 6).",
+      "standing": "[Conjecture]. Chapters 4, 6, 7 and 13.",
+      "chapters": "Chapters 4, 6, 7 and 13"
+    },
+    {
+      "number": 5,
+      "title": "Physical description requires five domains",
+      "group_section": "F.2 The cosmos and its physical ontology",
+      "in_plain_words": "Every physical quantity is built from five basic kinds: Matter, Energy, Space, Time and Information.",
+      "ime_cosmos": "The five domains organise all physical quantities and their units, and the seven base units of the SI reduce to them. The symbols for Matter and Energy as dimensions are kept apart from M and E as attributes of the plenum.",
+      "standard_physics": "The SI uses seven base quantities: length, mass, time, electric current, temperature, amount of substance and luminous intensity.",
+      "logic_and_evidence": "Mechanical quantities reduce to energy arranged in space and time, and counting enters every measurement; the five domains carry the same content as the seven base units with fewer independent kinds (Chapter 2).",
+      "standing": "[Interpretive], as an organising scheme. Chapter 2.",
+      "chapters": "Chapter 2"
+    },
+    {
+      "number": 6,
+      "title": "Space is formatted, and time is ordered change",
+      "group_section": "F.3 Geometry, quanta and the elementary substrate",
+      "in_plain_words": "Space is laid out like a grid. Time is the orderly sweep of change across that grid. The order of events is fixed everywhere; the speed at which a clock ticks depends on where the clock is and how it moves.",
+      "ime_cosmos": "The information grid supplies the organisation of space. Time begins with the ordered magnetic sweep across the grid, which orders events and gives time its direction; the order of events, kept by the informational layer, is not stretched by depth or by motion. Every clock is a standing wave of the electrostatic layer, and its rate is set by the plenum where it sits and by its motion through that layer, through the clock law of Postulate 28. The sweep orders; the plenum sets the rate.",
+      "standard_physics": "In relativity time is a coordinate of spacetime, and the rate of a clock is the proper time that the metric assigns to its path.",
+      "logic_and_evidence": "Clocks run slow by U/c^2 when held deeper in a potential and by v^2/2c^2 when they move, and both effects are measured to parts in 10^5 and 10^9 . The IME derives both from the plenum: the first from the index of the medium, the second from the clock theorem (Chapter 3).",
+      "standing": "[Conjecture], for the origin of time; [Derived], for the rate of clocks. Chapters 3 and 5.",
+      "chapters": "Chapters 3 and 5"
+    },
+    {
+      "number": 7,
+      "title": "Information is geometry and quantitative organisation",
+      "group_section": "F.3 Geometry, quanta and the elementary substrate",
+      "in_plain_words": "The grid of space is made of identical twelve-faced cells, packed without gaps. Counting the cells around any cell gives the inverse-square law.",
+      "ime_cosmos": "The grid is a packing of rhombic dodecahedral cells, each touching twelve neighbours face to face. The cells reached in k steps from face to face number N(k)=10k^2+2 , and this growth as the square of the distance is the counting behind the inverse-square law. The twelve faces lie in six opposite pairs, whose six axes form three perpendicular pairs; that geometry carries the flavours of matter (Postulate 34).",
+      "standard_physics": "Space is a continuum, and the inverse-square law follows from the spreading of flux over the area of a sphere in three dimensions.",
+      "logic_and_evidence": "The rhombic dodecahedron is the cell of the densest packing of equal spheres, which Kepler conjectured and Hales proved (Hales, 2005), and it is the only one of Fedorov’s five space-filling solids whose twelve neighbours are all equivalent. Waves on the coupled grid travel at the same speed in every direction at long wavelengths (Chapter 7).",
+      "standing": "[Conjecture], for the grid; [Derived], for its counts. Chapters 2 and 7.",
+      "chapters": "Chapters 2 and 7"
+    },
+    {
+      "number": 8,
+      "title": "The hierarchy has an elementary floor",
+      "group_section": "F.3 Geometry, quanta and the elementary substrate",
+      "in_plain_words": "The nesting of systems stops at a smallest unit, one cell of space. Inside the cell the medium is smooth.",
+      "ime_cosmos": "A single stable cell is the least unit of the spatial hierarchy. Below it lies the cell’s internal continuum, not a further lattice of smaller cells. The size of the cell, and the relation between geometrical cells and units of energy, are fixed by measurement: light and particles must cross the grid without lattice effects down to the shortest wavelengths observed (C21).",
+      "standard_physics": "Space has no smallest unit; the Planck length, 1.6×10^−35 m, is a suggested scale for a future theory of quantum gravity, not part of established theory.",
+      "logic_and_evidence": "A floor gives every collapse a finite end and gives the vacuum energy a natural cut-off: the cell lowers the famous excess of the vacuum’s zero-point energy from 10^120 to 10^55 (Chapter 13).",
+      "standing": "[Conjecture]; the size of the cell [Open]. Chapters 6, 7 and 13.",
+      "chapters": "Chapters 6, 7 and 13"
+    },
+    {
+      "number": 9,
+      "title": "Formation changes configurations while accounting for energy",
+      "group_section": "F.3 Geometry, quanta and the elementary substrate",
+      "in_plain_words": "Matter is made by the medium taking stable shapes. When matter forms, binds, breaks or shines, energy is moved about but never lost, and a body’s mass is the energy it holds.",
+      "ime_cosmos": "Matter forms as stable, localised configurations of the plenum. Composition, binding, unbinding and radiation redistribute energy and the conserved quantities. Mass counts the energy a configuration retains, binding and field energy included, and the mass relation of Postulate 33 shows how each part of that energy is weighed.",
+      "standard_physics": "Mass is the rest energy of a system divided by c^2 , binding energy included; matter is made of elementary particles whose masses come from the Higgs field and from the energy of confined quarks and gluons.",
+      "logic_and_evidence": "Binding, fusion and annihilation change the count of a body’s mass by millions of base units, and the proton’s mass is almost all field energy; a count of matter is therefore a count of energy (Chapters 13 and 14).",
+      "standing": "[Derived], as an account of energy. Chapters 5, 14 and 16.",
+      "chapters": "Chapters 5, 14 and 16"
+    },
+    {
+      "number": 10,
+      "title": "The plenum divides its work between three functional layers",
+      "group_section": "F.4 The medium, its constants and light",
+      "in_plain_words": "The plenum works in three layers. One keeps the grid and the count. One carries light and holds matter, and its circulation around a star gives weight. One carries spin and rotation.",
+      "ime_cosmos": "The informational layer keeps the grid, the count and the order of events; it carries the correlations of entangled systems, which carry no signal, and the uniform formatting energy of the plenum. The electrostatic layer is a superfluid. It carries light, holds formed matter and keeps the frame of rotation and of clocks, and at the level of a star and its planets it is the whirlpool: a circulation on spherical shells in every orientation, whose average is zero. The magnetic layer is a hyperfluid that carries spin, net rotation and induction. Around a star it carries the net swirl that accompanies the whirlpool, and in the atom it acts on the electrostatic layer at the envelope of the electrons. Because the circulation of the electrostatic layer averages to zero, it gives light no net rotation to share; the frame in which light travels and clocks keep time is carried with the Earth round the Sun but does not turn with the Earth’s daily rotation.",
+      "standard_physics": "Light needs no medium, and there is no preferred frame; the Earth’s rotation is detected optically by the Sagnac effect, as a rotation relative to inertial frames.",
+      "logic_and_evidence": "The flying clocks of Hafele and Keating measured an east-west difference of 332 ± 12 ns. A non-rotating electrostatic frame predicts 315 ± 31 ns; a frame turning with the Earth predicts 35 ± 23 ns and is excluded by 11.5 standard deviations (Hafele & Keating, 1972a, 1972b; Chapter 3). The aberration of starlight requires a carrier of light that does not rotate on average, which is what the electrostatic layer is (Chapter 11).",
+      "standing": "[Conjecture], for the layers; [Supported], for the non-rotating frame of clocks. Chapters 3, 4 and 8.",
+      "chapters": "Chapters 3, 4 and 8"
+    },
+    {
+      "number": 11,
+      "title": "The medium has constitutive responses and a reference scale",
+      "group_section": "F.4 The medium, its constants and light",
+      "in_plain_words": "The two basic constants of the plenum are its electric response and its magnetic response. The speed of light and the impedance of space follow from them.",
+      "ime_cosmos": "The permittivity ε and the permeability μ are the primary properties of the plenum, its electric and magnetic responses, and c=1/√(εμ), Z=√(μ/ε). A density of the plenum ρ_0 and a stiffness Y follow from them through a reference field: ρ_0c^2=ε_0E_0^2 , with E_0=cB_0 and B_0=1 T, gives ρ_0=ε_0B_0^2≈8.854×10^−12 kg m⁻³ and Y=ρ_0c^2≈7.96×10^5 Pa.",
+      "standard_physics": "ε_0 and μ_0 are constants of the SI; since 2019 ε_0 is fixed by the measured fine-structure constant. The vacuum has no density or stiffness.",
+      "logic_and_evidence": "Quantum electrodynamics already treats the vacuum as polarisable, with virtual pairs screening every charge like a dielectric. The IME reads the two constants as the responses of a real medium, and the density and stiffness as the inertia and tension of that medium’s own field.",
+      "standing": "[Derived], given the reference field; [Conjecture], as ontology. Chapters 1, 8 and 11.",
+      "chapters": "Chapters 1, 8 and 11"
+    },
+    {
+      "number": 12,
+      "title": "Light is a propagating signal with real quanta",
+      "group_section": "F.4 The medium, its constants and light",
+      "in_plain_words": "Light is a ripple of the electrostatic layer, kept going by the magnetic layer. It comes in packets of energy, the photons.",
+      "ime_cosmos": "Light is the transverse signal of the electrostatic layer, induced through the magnetic layer: a changing electric field of the plenum induces a magnetic one, which induces the next electric field, so that the signal travels with c^2=1/(εμ) . Each mode exchanges energy in quanta E=hν and momentum p=E/c , and the photon is the quantum of the plenum’s vibration, as the phonon is the quantum of a crystal’s.",
+      "standard_physics": "Light is the quantised electromagnetic field, propagating in vacuum without a medium, with c^2=1/(ε_0μ_0) .",
+      "logic_and_evidence": "Maxwell’s equations are equations of mutual induction, and their speed is the one the plenum’s constants give. A single photon sent to a beam splitter is registered at one detector or the other, never both, thirteen standard deviations below the classical bound (Grangier et al., 1986), so the quantum belongs to the field and not to the detector alone (Chapter 12).",
+      "standing": "[Established], for the speed and the quanta; [Conjecture], for the carrying layer. Chapters 11 and 12.",
+      "chapters": "Chapters 11 and 12"
+    },
+    {
+      "number": 13,
+      "title": "Mass measures the total energy of formation",
+      "group_section": "F.5 Mass, equivalence and the cause of weight",
+      "in_plain_words": "A body’s mass is the whole energy it holds.",
+      "ime_cosmos": "The material mass, mahattva, is the energy held by a body, with its rest energies, binding energies and internal field energies included: m=E/c^2 . A count of formation is an account of energy, not a count of nuclei or electrons.",
+      "standard_physics": "The same relation, m=E/c^2 , holds for any closed system at rest.",
+      "logic_and_evidence": "Since 2019 the kilogram is defined through the Planck constant, so that a mass is a frequency, 1.356×10^50 Hz for one kilogram (Chapter 14).",
+      "standing": "[Established], as m=E/c^2 ; [Interpretive], as the reading of mahattva. Chapters 14 and 16.",
+      "chapters": "Chapters 14 and 16"
+    },
+    {
+      "number": 14,
+      "title": "The interface is distinct from the measure of coupling",
+      "group_section": "F.5 Mass, equivalence and the cause of weight",
+      "in_plain_words": "The plenum pushes on an atom at the edge of its electron cloud, and the strength of the push follows the atom’s whole energy. The nucleus is a small hard core that the plenum does not grip.",
+      "ime_cosmos": "The boundary of the electron envelope is the interface through which the plenum’s push acts on an atom, and the strength of the coupling follows the total energy enclosed. The nucleus is a minor physical obstruction with no grip on the plenum, and it holds its envelope magnetically, through its electrons. The reference density times the room a body’s atoms occupy, ρ_0V_ex , enters only a small reactive correction: an inward push on that volume, of fractional size ρ_0/ρ , the anti-buoyancy of Postulate 35.",
+      "standard_physics": "Gravity couples to the whole energy and momentum of a body through the stress-energy tensor; there is no interface.",
+      "logic_and_evidence": "The nucleus yields to an electric field about a part in 10^15 of what its own electron cloud yields: the polarisability of the deuteron, the most loosely bound nucleus, is 0.637 cubic femtometres against 6.67×10^−31 cubic metres for the hydrogen atom (Chapter 18).",
+      "standing": "[Conjecture], for the interface; [Supported], for the closure of the nucleus; [Derived], for the size of the correction. Chapters 17 and 18.",
+      "chapters": "Chapters 17 and 18"
+    },
+    {
+      "number": 15,
+      "title": "Equivalence follows from universal energy coupling",
+      "group_section": "F.5 Mass, equivalence and the cause of weight",
+      "in_plain_words": "Heavy and light bodies fall alike because weight and inertia both act on the same thing, the body’s energy. The plenum’s small push on a body’s volume makes dense and less dense bodies fall very slightly differently.",
+      "ime_cosmos": "Every part of a body communicates with every other at the one speed c (Theorem 14.1), so that the energy of each part weighs and resists alike, and for a bound system at rest Laue’s balance of internal stresses makes the whole weigh as its total energy: inertial and gravitational mass are equal. The plenum is the same inside a body and outside it; its reactive push on the room a body’s atoms occupy depends on the composition of the atoms and their arrangement, through the body’s density, not on the kind of its nuclei, and gives a signed difference in free fall of η(Ti,Pt)=+1.56×10^−15 for the MICROSCOPE specimens. A strong nucleus holds its atom denser through the magnetic layer, and the denser body takes the smaller share of the push.",
+      "standard_physics": "The equality of inertial and gravitational mass is a postulate of general relativity, tested and assumed, with no difference predicted between materials.",
+      "logic_and_evidence": "MICROSCOPE measured η(Ti,Pt)=(−1.5±2.7)×10^−15 (Touboul et al., 2022); the IME value lies 1.1 standard deviations from it, with nothing adjusted. Graphite and diamond, one element in two densities, decide by their sign whether the push belongs to the plenum or to matter (Chapter 18).",
+      "standing": "[Derived], as a theorem; the violation a distinctive prediction. Chapters 14, 17 and 18.",
+      "chapters": "Chapters 14, 17 and 18"
+    },
+    {
+      "number": 16,
+      "title": "Gravity is the central push of a whirlpool circulating on shells",
+      "group_section": "F.5 Mass, equivalence and the cause of weight",
+      "in_plain_words": "Every body stirs the plenum around it into a whirlpool that circulates in every direction at once. The pressure of the whirlpool grows outward and pushes things toward the centre. The plenum is the same inside a body and outside it: the push comes from its motion, not from its being thinner inside, as Newton supposed in his Query 21. A slower turning of the whole, tied to the body’s spin, sets the plane of its orbits. Magnetism has its own work: it presses the plenum near its source, as the pinch, and the pinch fades with distance from the source; the rotating flow carries magnetism out to the heliopause and winds it into a spiral; and the electrostatic whirlpool pushes bodies toward their centre.",
+      "ime_cosmos": "The coupling of the electrostatic layer at the boundaries of electrons stirs a circulation on spherical shells in all orientations; its pressure increases outward and pushes a body toward the centre, at any orbital inclination, with g=Φ/r^2 . The whirlpool is level-wise. Around a star it lives in the electrostatic layer with zero average, and its companion, a net axial swirl tied to the star’s rotation, lives in the magnetic layer, where it gives frame dragging and the planarity of orbits. In the atom the circulation is the magnetic layer acting on the electrostatic at the envelope, and the nucleus has neither a frictional nor an electrostatic grip. The division of labour is Hypothesis 17.1: the pinch of a dipole falls as the cube of the distance and gives way to the flow at the Alfvén surface, about 19 solar radii from the Sun; the rotating flow carries the field to the heliopause and winds it into the Parker spiral; the radial push is the electrostatic whirlpool’s.",
+      "standard_physics": "Gravity is the curvature of spacetime produced by energy and momentum (general relativity), or an attraction between masses (Newton); no medium circulates. The Sun’s field is carried outward by the solar wind plasma, to which it is frozen, and wound into a spiral (Parker, 1958).",
+      "logic_and_evidence": "Polar and retrograde orbits, from Ulysses over the Sun’s poles to Triton round Neptune, show that weight points at the centre for every orbit, as a circulation in every orientation requires; Christiaan Huygens proposed such a whirlpool in 1690 (Huygens, 1690; Chapter 17). Weight follows mass, not magnetism: Venus and Mars, with no global dipole, and Jupiter, with a dipole twenty thousand times the Earth’s, weigh and bend light by their masses (Fomalont & Kopeikin, 2003), and nothing follows the Sun’s eleven-year reversal. The Sun’s field from the Earth to the heliopause is up to ten million times a dipole’s, the field carried by the flow (Burlaga et al., 2005; Kasper et al., 2021; Chapter 17, Section 17.5.4). The derivation of the full three-dimensional flow from the rotating envelopes of atoms is the next step (C11).",
+      "standing": "[Conjecture]; the derivation [Open]; the division of labour with magnetism [Refined], its measurements [Established]. Chapters 6, 8, 17 and 19.",
+      "chapters": "Chapters 6, 8, 17 and 19"
+    },
+    {
+      "number": 17,
+      "title": "The gravitational coupling is reactive",
+      "group_section": "F.5 Mass, equivalence and the cause of weight",
+      "in_plain_words": "The plenum’s hold on matter is springy, not sticky: it gives back all the energy it takes, so orbits last.",
+      "ime_cosmos": "The principal coupling between matter and the plenum stores and returns energy rather than acting as friction. Three channels act: carriage of a falling body with its neighbourhood of plenum, the radial pressure felt as weight by a body that is held, and the azimuthal circulation associated with rotation.",
+      "standard_physics": "There is no medium, so there is nothing to dissipate; orbits last because gravity is conservative.",
+      "logic_and_evidence": "The planets have kept their orbits for billions of years, and radar and spacecraft ranging bound any dissipative part of the medium’s action below one part in 10^15 of the force that holds each orbit (Chapter 8, C1).",
+      "standing": "[Supported], by the stability of orbits. Chapters 1, 8 and 18.",
+      "chapters": "Chapters 1, 8 and 18"
+    },
+    {
+      "number": 18,
+      "title": "The Plenum Influence Parameter is the primary kinematic measure of orbital influence",
+      "group_section": "F.6 The Plenum Influence Parameter, embedded systems and magnetic organisation",
+      "in_plain_words": "The strength of a body’s gravity is read straight from the orbits around it, as the speed squared times the radius, without needing the constant G.",
+      "ime_cosmos": "For a circular orbit the Plenum Influence Parameter, Φ=v^2r , in m³ s⁻², follows from radius and speed, or from radius and period. After the secondary’s share is accounted for, it characterises the primary’s field. It is the strength of the primary’s whirlpool.",
+      "standard_physics": "The same quantity is the product GM of the constant of gravitation and the mass.",
+      "logic_and_evidence": "Φ for the Earth is known to two parts in 10^9 from satellite orbits, while G is known only to about 2×10^−5 and its best measurements disagree by 550 parts per million. The directly measured quantity is the natural one (Chapters 14 and 17).",
+      "standing": "[Established], as kinematics; [Interpretive], as the strength of the whirlpool. Chapters 6 and 17.",
+      "chapters": "Chapters 6 and 17"
+    },
+    {
+      "number": 19,
+      "title": "A local PIP operates within a host environment",
+      "group_section": "F.6 The Plenum Influence Parameter, embedded systems and magnetic organisation",
+      "in_plain_words": "Each whirlpool sits inside a larger one: the Earth’s inside the Sun’s, the Sun’s inside the Galaxy’s.",
+      "ime_cosmos": "A body’s whirlpool is embedded in the whirlpool of its host tier, and the embedded PIP names this setting. The law by which nested whirlpools combine, and the field of a moving source, are the next derivations.",
+      "standard_physics": "Gravitational fields superpose in Newtonian gravity and combine nonlinearly in general relativity; the hierarchy of systems plays no special role.",
+      "logic_and_evidence": "The Earth-Moon system moves within the Sun’s field, and the Sun within the Galaxy’s, as the IME’s nested tiers describe; the preferred-frame parameters, α_1<4×10^−5 and α_2<2×10^−9 , set what the combining law must meet (Chapter 23).",
+      "standing": "[Conjecture]; the law [Open]. Chapters 6, 19 and 22.",
+      "chapters": "Chapters 6, 19 and 22"
+    },
+    {
+      "number": 20,
+      "title": "Dipoles are nested and coupled by induction",
+      "group_section": "F.6 The Plenum Influence Parameter, embedded systems and magnetic organisation",
+      "in_plain_words": "A body is a magnet when a current flows inside it, and the magnets of a system are linked to one another by induction, like the coils of a transformer. Turning alone does not make a magnet: weight is a count, spin is a memory, and magnetism is an order.",
+      "ime_cosmos": "A body’s dipole is the readout of its rotation acting on a convecting conductor: rotation organises the currents, the flow of heat out of the core drives them, and the conductor carries them. A body that only turns carries its positive and negative charges together and is no magnet. Changing flux couples each dipole by induction to the tier above. Spin itself is conserved and needs no engine; the present change of a planet’s day is set by the tides, and the torque of induction on a planet is a calculation still to be made.",
+      "standard_physics": "Planetary fields are made by dynamos in conducting, convecting, rotating interiors; induced fields in moons such as Europa and Callisto are established.",
+      "logic_and_evidence": "The Galileo magnetometer found dipoles induced in Europa and Callisto by Jupiter’s sweeping field. Across the six magnetised planets the dipole grows with rotation, and Uranus, with a fifth of Neptune’s internal heat, has the stronger dipole, an order the IME reading gives correctly. Mars turns like the Earth and has no dipole, its liquid core not convecting, while Mercury and Ganymede turn slowly and have dipoles: the dipole follows the engine, not the spin (Chapter 19, Table 19.4).",
+      "standing": "[Conjecture]; the three resultants [Derived]; the torque [Open]. Chapters 4, 10, 19 and 20.",
+      "chapters": "Chapters 4, 10, 19 and 20"
+    },
+    {
+      "number": 21,
+      "title": "Magnetism holds the plane of the plenum while rotation thins matter",
+      "group_section": "F.6 The Plenum Influence Parameter, embedded systems and magnetic organisation",
+      "in_plain_words": "Near their sources magnetic fields keep the plenum taut and hold it flat in a central plane, and rotation keeps the matter in that plane thin. That is why the heavens are flat.",
+      "ime_cosmos": "Near each source the embedded magnetic dipoles press the plenum taut, and the pinch fades with distance from the source, a dipole’s field as the cube of the distance; beyond the Alfvén surface the rotating flow carries the field to the heliopause (Postulate 16). A rotating body draws its dipole out along its equator, so that the field runs one way above the plane and the other way below it, and the current sheet between them is pinched toward the plane, holding the taut plenum there, as in a toroidal pinch. Rotation and dissipation set the thickness of the matter.",
+      "standard_physics": "Discs flatten because a rotating cloud loses energy by radiation while keeping its angular momentum; magnetic fields shape star-forming clouds and collimate jets.",
+      "logic_and_evidence": "The Sun maintains such a current sheet beyond the planets, the heliospheric current sheet; discs are aligned with the magnetic field in some star-forming regions; and the planets revolve within about seven degrees of the Sun’s equator, in the sense of its rotation (Chapter 10).",
+      "standing": "[Conjecture], for the plenum held in the plane; [Supported], for the orientation of discs at birth. Chapter 10.",
+      "chapters": "Chapter 10"
+    },
+    {
+      "number": 22,
+      "title": "A locality index describes the optical response to gravity",
+      "group_section": "F.7 Optical gravity, genesis and cosmic architecture",
+      "in_plain_words": "Near a mass the plenum’s two constants rise together. Light crosses that region more slowly, as seen from far away, and clocks there tick more slowly. One number, the locality index, describes it all.",
+      "ime_cosmos": "The permittivity and the permeability vary together with the depth of the potential, ε=Kε_0, μ=Kμ_0, K=exp(2GM/rc^2). The coordinate speed of light is c_0/K and clocks run at K^(−1/2) . Locally measured light speed is always c , because every rod and clock is a standing wave of the same medium. Because the two constants change in step, their ratio, the impedance, is locked (Postulate 29), and their common value also changes from epoch to epoch (Postulate 30).",
+      "standard_physics": "Gravity curves spacetime, and light follows its null geodesics; the metric of general relativity gives the same post-Newtonian parameters, β=γ=1 .",
+      "logic_and_evidence": "Jerzy Plebański proved in 1960 that light in curved spacetime travels exactly as in flat space filled with a medium whose permittivity and permeability vary together (Plebański, 1960). The index reproduces the bending of light (1.751″ at the solar limb), the Shapiro delay, the gravitational redshift and the advance of Mercury’s perihelion, 42.98″ a century (Chapters 3, 11 and 22).",
+      "standing": "[Derived], for the exterior; [Supported], by the tests of the Solar System. Chapters 3, 11 and 22.",
+      "chapters": "Chapters 3, 11 and 22"
+    },
+    {
+      "number": 23,
+      "title": "Cosmic genesis proceeds through ordered formation",
+      "group_section": "F.7 Optical gravity, genesis and cosmic architecture",
+      "in_plain_words": "The cosmos did not explode from a point. It unfolded in order: first space was laid out, then time began to run, then matter condensed. The microwave background is the glow of the boundary of the formatted cosmos.",
+      "ime_cosmos": "The Big Bloom begins with unformatted potential, followed by the formatting of space, the magnetic sweep and the electrostatic condensation of matter, and formation continues as a reorganisation of the same substrate. Formatted energy lies inside the boundary of the cosmos; unformatted energy stays beyond it. The microwave background is the glow of that boundary, seen at the last-scattering distance, at a redshift of about 1090, where its temperature is about 2970 K. Light reflects back from the boundary, so that images appear beyond the glow, a holographic illusion.",
+      "standard_physics": "The universe began hot and dense in a Big Bang; the microwave background is the light released when the universe became transparent, about 380,000 years after the beginning, stretched since by expansion.",
+      "logic_and_evidence": "A cavity whose walls glow at one temperature fills with blackbody light, and the tightening plenum of Postulate 30 carries that light to the observer with its blackbody form intact and its temperature rising with redshift as 1+z , as measured; the isotropy is that of a cavity, a hohlraum, and needs no central position, and the deficit of correlation at the largest angles is the footprint of a finite cavity. No singularity arises, because matter never gathers into a point. The acoustic peaks and the abundances of the light elements are the next calculations (Chapters 5 and 9).",
+      "standing": "[Conjecture], for the boundary; [Derived], for the spectrum given the boundary; the peaks and abundances [Open]. Chapters 5 and 9.",
+      "chapters": "Chapters 5 and 9"
+    },
+    {
+      "number": 24,
+      "title": "The cosmos has a finite organised architecture",
+      "group_section": "F.7 Optical gravity, genesis and cosmic architecture",
+      "in_plain_words": "The whole cosmos has a shape: an outer sphere of information, a magnetic torus inside it, and a disc of matter at its centre. Its edge lies at the distance from which the microwave background reaches the observer.",
+      "ime_cosmos": "The large-scale cosmos comprises an outer informational sphere, an inner magnetic torus and an equatorial matter disc, the Cosmic Chakra, organised about a central rotating body; the golden ratio between the torus’s radii is a further conjecture. The boundary lies at the last-scattering distance, beyond all clusters, and acts as a mirror, so that a central disc may be seen in many reflections. The compact bodies at the centres of galaxies are dark stars (Postulate 31).",
+      "standard_physics": "The universe is homogeneous and isotropic on large scales (the cosmological principle), spatially flat to about a part in a thousand, with no edge and no centre.",
+      "logic_and_evidence": "Flat structures of matter are found at every tier that can be resolved, from the plane of the planets to the Local Sheet of galaxies; no matched circles appear inside the last-scattering distance (C30), as a boundary placed there requires; and the preferred directions on the sky, the quasar dipole and the alignments of the largest patterns of the background, point to structure beyond the cosmological principle (Chapter 9).",
+      "standing": "[Conjecture]. Chapters 5, 6 and 9.",
+      "chapters": "Chapters 5, 6 and 9"
+    },
+    {
+      "number": 25,
+      "title": "Quantum correlations belong to the joint state",
+      "group_section": "F.7 Optical gravity, genesis and cosmic architecture",
+      "in_plain_words": "Two entangled particles are one system written into the grid. Measuring one is correlated with the other at once, but no message can be sent that way.",
+      "ime_cosmos": "Entangled systems are one joint state in the informational layer. A sequential update of the grid state gives the quantum cosine, E(a,b)=−cosθ for the singlet, and the correlation carries no controllable signal.",
+      "standard_physics": "Quantum mechanics describes entangled systems by one state vector; the correlations violate Bell’s inequality and permit no signalling, with no mechanism given.",
+      "logic_and_evidence": "The loophole-free Bell tests of 2015 confirmed the cosine correlation and its non-separability; the grid model reproduces it exactly (Chapter 15; Appendix C).",
+      "standing": "[Consistent], for the correlation; [Interpretive], for the preferred frame of the update. Chapters 15 and 16.",
+      "chapters": "Chapters 15 and 16"
+    },
+    {
+      "number": 26,
+      "title": "Quantum ontology includes structure, action and relation",
+      "group_section": "F.8 Quantum principles and empirical accountability",
+      "in_plain_words": "The ancient categories of Kaṇāda’s Vaiśeṣika Sūtra, read physically, give twelve principles that the quantum world obeys.",
+      "ime_cosmos": "Chapter 16 reads the categories of the Vaiśeṣika Sūtra as an ontology of quanta and draws from them twelve principles, which extend the informational attribute into number, composition, persistence and the state of a whole (Table AF.2).",
+      "standard_physics": "Quantum mechanics and quantum field theory supply the dynamics without an ontology of categories; what the theory is about is left to interpretation.",
+      "logic_and_evidence": "Each of the twelve principles is borne out by measurement, from the Casimir force to the Bell tests, as Table AF.2 shows; the categories supply the distinctions, and the measurements carry the evidence.",
+      "standing": "[Interpretive], for the reading; [Established], for the physics of each principle. Chapter 16.",
+      "chapters": "Chapter 16"
+    },
+    {
+      "number": 27,
+      "title": "The framework makes discriminating predictions",
+      "group_section": "F.8 Quantum principles and empirical accountability",
+      "in_plain_words": "The IME Cosmos names, in advance, the experiments that will tell it apart from standard physics, and gives the numbers.",
+      "ime_cosmos": "Six predictions differ from those of standard physics: a vertical round-trip anisotropy of light of 7.0×10^−10 in a laboratory held on the Earth’s surface, and none in orbital free fall; a signed difference in free fall, η(Ti,Pt)=+1.56×10^−15 for the MICROSCOPE specimens and +1.55×10^−15 for the pure elements; a difference in free fall of +1.40×10^−15 between graphite and diamond, which hold the same carbon atoms in two arrangements, whose sign decides whether ρ_0 belongs to the plenum or to matter; a shadow of Sagittarius A* whose critical impact parameter is 4.6 per cent larger than Kerr’s; a tau lepton mass of 1776.97 MeV from the Koide angle of the cell; a drift of the redshifts of galaxies with time that follows the tightening law.",
+      "standard_physics": "General relativity predicts no vertical anisotropy beyond about 10^−19 , no difference in free fall for any pair, including graphite and diamond, and the Kerr shadow; the Standard Model does not predict the tau mass, which is measured.",
+      "logic_and_evidence": "Wherever an effect acts on all bodies alike, the IME and general relativity give the same numbers, as Chapter 21 shows; the framework is therefore tested where its effects are not universal, and every prediction above is of that kind. Three can be decided with present technology or existing data (Chapter 23).",
+      "standing": "Each prediction carries its label in its chapter; together they are the distinctive predictions of the ledger. Chapters 3, 13, 18, 19, 21, 22 and 23.",
+      "chapters": "Chapters 3, 13, 18, 19, 21, 22 and 23"
+    },
+    {
+      "number": 28,
+      "title": "The clock law",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "Every clock, of whatever kind, slows by the same two factors: one for how deep it sits in the plenum, one for how fast it moves through the electrostatic layer.",
+      "ime_cosmos": "Every clock runs at f/f_0=K^(−1/2)√(1−w^2/c^2), where K is the locality index where the clock sits and w its speed through the electrostatic layer. The first factor is the half power of the index, the depth of the clock’s standing wave in the plenum. The second is the clock theorem: a clock whose internal states are standing forms of the plenum, communicating at the signal speed of the electrostatic layer, slows by that one factor whatever it is made of (Theorem 3.1). The superfluid’s critical speed, in Landau’s sense, is c . The law has no free coefficient.",
+      "standard_physics": "The proper time of a clock follows from the metric of general relativity, dτ/dt≈√(1−2U/c^2−v^2/c^2) in a weak field, for every clock alike.",
+      "logic_and_evidence": "One factor serves electromagnetic, nuclear and weak processes, from optical clocks moving at 10 metres a second to muons stored at γ=29.33 , over nineteen decades of the effect; the flying clocks of 1971 fix the frame of the motion (Postulate 10; Chapter 3).",
+      "standing": "[Derived]; [Supported], by clocks at different heights and in motion. Chapter 3.",
+      "chapters": "Chapter 3"
+    },
+    {
+      "number": 29,
+      "title": "The impedance lock and the standing waves of matter",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "The plenum’s two constants always change together, so their ratio never changes. That keeps every atom, and so every ruler and clock, the same pattern everywhere.",
+      "ime_cosmos": "The permittivity and the permeability change in step, ε=Kε_0 and μ=Kμ_0 , at every depth and in every epoch. The impedance of the plenum, Z=√(μ/ε)≈376.73 Ω, is therefore locked, and with it the fine-structure constant, α=Ze^2/2h. Rods, atoms and clocks are standing waves of the plenum, and a locked impedance keeps their pattern, so that every observer, in every galaxy, every void and every depth, measures the same constants and the same local speed of light.",
+      "standard_physics": "α is a constant of nature, assumed the same everywhere; the constancy is tested, not explained.",
+      "logic_and_evidence": "Atomic clocks compared through the year, as the Earth’s depth in the Sun’s potential changes, hold any change of α with depth to about 10^−8 of U/c^2 ; quasar spectra hold it to about 10^−6 across the epochs (C14a, C31). The lock gives both results in one statement.",
+      "standing": "[Supported]; the derivation of the lock from the coupling of the layers [Open]. Chapters 3 and 11.",
+      "chapters": "Chapters 3 and 11"
+    },
+    {
+      "number": 30,
+      "title": "The plenum tightens from epoch to epoch",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "The whole plenum grows slowly tauter from epoch to epoch. Light that set out long ago keeps the spacing of its crests, counted in cells, while every atom shrinks a little; so old light arrives redder. This gives every observation of the expanding universe, and its steady part is the cosmological constant.",
+      "ime_cosmos": "The common value of ε and μ grows from epoch to epoch, an epoch being a stage in the order of events. Light crossing the tightening plenum conserves its wavenumber, while every rod and atom, a standing wave, shrinks as K^(−1/2) . Light emitted when the index was K_e arrives where it is K_0 with 1+z=√(K_0/K_e), H=1/2dlnK/dτ, and signals sent an interval apart arrive 1+z times as far apart. The tightening is identical in every observable consequence to an expansion with scale factor a=√(K) , and the Hubble rate is half the rate of tightening. The redshift of a distant galaxy is a change in the medium, not an expansion of space: the tightening while the light is in flight gives the main term, which grows with distance; the depth of the source in the denser plenum of its galaxy, from which the light climbs into the rarer plenum of the voids, adds a gravitational redshift; and the galaxy’s motion through the plenum adds a Doppler shift. The part of the tightening law that does not fade is the uniform formatting energy of the informational layer, which is the cosmological constant read as a property of the plenum; taut walls of galaxies and looser voids differ in their rate of tightening. The speed of 4.29c once inferred for light in the voids is the speed of light of the epoch at z=1.07 , expressed in present units, when εμ was lower by a factor of 18.4; that light set out 8.2 billion years ago.",
+      "standard_physics": "Space itself expands, described by the Friedmann-Lemaître metric with a scale factor a(t) ; the redshift is the stretching of light by expansion, and the cosmological constant Λ is a parameter whose value is not explained.",
+      "logic_and_evidence": "A whistle heard under water keeps its pitch, although its speed and wavelength rise more than fourfold: a wave crossing a still change of medium keeps its frequency, and only a medium that changes while the wave is inside it shifts the frequency, as time refraction shows (Chapter 11). A medium whose index depends on time alone is mathematically the same as a flat expanding universe, as Robert Dicke and Christof Wetterich showed for such readings (Dicke, 1962; Wetterich, 2013). The light curves of distant supernovae are stretched by exactly 1+z ; the temperature of the microwave background rises as 1+z ; the surface brightness of galaxies falls as the Tolman test requires; the tightening plenum gives all three. It also gives the cosmological constant a physical source (Chapter 3, Section 3.8).",
+      "standing": "[Derived], for the identity with expansion; [Conjecture], as the physical account. Chapters 3, 9 and 11.",
+      "chapters": "Chapters 3, 9 and 11"
+    },
+    {
+      "number": 31,
+      "title": "The dark star",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "A body squeezed far enough becomes a dark star. It has no surface and no event horizon. It has a narrowest point, the throat, and beneath it a deep well from which less and less light escapes.",
+      "ime_cosmos": "The exterior of the locality index reaches a least areal radius, the throat, at R=eGM/c^2 , where u=GM/(rc^2)=1 . Within it lies the inner well, where the index rises without limit and clocks slow without limit. Light from a static emitter escapes only within a cone of half-angle ψ_c , sinψ_c=2eu e^−2u, so that 16 per cent of the light emitted in all directions escapes at the throat, and less from deeper in the well. Outside the throat no static clock runs slower than e^−1 . A rotating dark star has no ergoregion below a spin parameter of about 1.36, and the critical impact parameter of its shadow is 4.6 per cent larger than Kerr’s.",
+      "standard_physics": "A collapsed body is a black hole with an event horizon, the Kerr solution for a rotating one, and a singularity at its centre.",
+      "logic_and_evidence": "Matter falling into Sagittarius A* shows no glow of a surface, and stars torn apart by such bodies show no flashes of impact; a dark star, with no surface, gives neither. The image of Sagittarius A* allows the larger shadow, and the next images will test it (Chapters 3, 6 and 22).",
+      "standing": "[Derived], from the exterior; [Conjecture], for the inner well. Chapters 3, 6 and 22.",
+      "chapters": "Chapters 3, 6 and 22"
+    },
+    {
+      "number": 32,
+      "title": "Forms of the plenum exist in three ways",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "Some forms of matter last on their own, some last only while something holds them together, and some exist only for an instant.",
+      "ime_cosmos": "Independent forms persist alone, because each is the lightest bearer of a quantity that the plenum conserves: the lightest neutrino, the electron and the proton. Supported forms persist only within a sustaining whole, and their lifetimes change with their support. Ephemeral forms exist briefly whatever their surroundings, from the muon to the top quark, and pass their energy and conserved quantities on to independent forms. How firmly a form exists is not measured by the energy it holds.",
+      "standard_physics": "Lifetimes follow from the available decay channels and their energies; the classification into ways of existing is not part of the theory.",
+      "logic_and_evidence": "The neutron decays in about fifteen minutes when free and persists when bound. The nucleus of rhenium-187 has a half-life of 4.16×10^10 years within its electrons and of 32.9 years when stripped of them; dysprosium-163, stable as an atom, decays in 47 days when bare. The heaviest elementary form, the top quark, is the most ephemeral, and the lightest, the neutrino, among the most persistent (Chapter 13).",
+      "standing": "[Interpretive], as a classification; [Established], for the data. Chapters 3, 13 and 16.",
+      "chapters": "Chapters 3, 13 and 16"
+    },
+    {
+      "number": 33,
+      "title": "Mass is the sum of the energies of a body’s parts, weighed with their stresses",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "Each part of a body contributes its energy to the body’s mass, together with its internal push or pull. For a whole body at rest the pushes and pulls cancel, so the mass is the total energy, plus a tiny share of plenum that the body carries along.",
+      "ime_cosmos": "The inertial mass of a body is M_I=εμ∑_a^​((E_a+Π_a))+C_mρ_0V_ex, where E_a is the energy of part a , Π_a its integrated pressure, εμ=1/c^2 , and the last term is the reactive added mass of the displaced plenum, with C_m the added-mass coefficient of the body’s shape. For a bound system at rest the pressures cancel (Theorems 14.1 to 14.3). In hydrogen the kinetic part weighs 5/3 of its energy and the Coulomb field 4/3, and together they weigh exactly the binding energy. The ratio of the proton’s mass to the electron’s follows from their magnetism, m_p/m_e=(g_p/|g_e|)(|μ_e|/μ_p)=1836.152 673 .",
+      "standard_physics": "The mass of a closed system is its total energy over c^2 ; Laue’s theorem and the virial theorem make the stresses cancel; particle masses come from the Higgs field and the energy of confinement.",
+      "logic_and_evidence": "Max Abraham’s factor of 4/3 for the field of a charged sphere, the puzzle of 1903, is the field’s own pressure (Abraham, 1903); the cohesion that cancels it is the plenum’s push. Every sector of matter so far weighed communicates at the speed of light: to 2.5×10^−7 by weighing energy and to 10^−11 to 10^−13 in free fall (C73; Chapter 14).",
+      "standing": "[Derived]. Chapter 14.",
+      "chapters": "Chapter 14"
+    },
+    {
+      "number": 34,
+      "title": "Flavour follows the geometry of the cell",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "The shape of the cell of space explains why matter comes in three generations, and puts the masses of the electron, the muon and the tau at one of the cell’s angles.",
+      "ime_cosmos": "The six face axes of the rhombic dodecahedral cell form three perpendicular pairs, which match the three generations of two flavours of quarks and leptons, with three colours and three light neutrinos following the same geometry. The vector of the square roots of the charged-lepton masses makes an angle of 44.9999​^∘±0.0002​^∘ with a threefold axis of the cell, Koide’s relation, which fixes the tau mass at 1776.97 MeV, and the mixing of the leptons lies near the tribimaximal pattern that the symmetry of the cell, the group S_4 , gives. The quark masses, charges and mixing are the next derivation, from a breaking of the cell’s symmetry.",
+      "standard_physics": "The number of generations is an input, not explained; the fermion masses and mixings are free parameters fitted to experiment, and Koide’s relation is an empirical regularity with no accepted derivation (Koide, 1983).",
+      "logic_and_evidence": "The Koide angle holds for the measured masses to two parts in a million of a right angle, and the measured tau mass agrees with the predicted value within its uncertainty (Chapter 13).",
+      "standing": "[Conjecture]; the tau mass [Speculative], as a prediction from geometry. Chapter 13.",
+      "chapters": "Chapter 13"
+    },
+    {
+      "number": 35,
+      "title": "The plenum does not drag the planets",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "A hydrogen balloon carried by the wind feels no wind at all, because it moves with the air. The planets move with the swirl that carries them, through a medium with no friction, so they feel no drag.",
+      "ime_cosmos": "Four reasons answer the oldest objection to a medium in space. First, a planet moves with the swirl that carries it, as a balloon moves with the wind; drag is a force on relative motion, and a body at rest in the flow that carries it feels none, however dense the medium. The net swirl that carries the rotational geometry of the solar system belongs to the magnetic layer, the layer of rotation, which also carries the spin of every particle and so the forms of which matter is built. Second, the medium is superfluid: by Landau’s criterion (Landau, 1941) a body slower than the critical speed cannot excite it, and for the plenum that speed is c , so steady motion meets no resistance, the quantum form of d’Alembert’s paradox (d’Alembert, 1752). Third, when a body is accelerated the medium responds reactively, with an added mass that stores energy and returns it, as George Green found for a pendulum swinging in a fluid (Green, 1833). Fourth, the grip of matter on the plenum is electrostatic and normal to the boundaries of electrons, not tangential, so nothing rubs. The inward push of the medium on a body’s volume is anti-buoyancy, a share ρ_0/ρ of a few parts in 10^15 added to its weight.",
+      "standard_physics": "There is no medium, so the question does not arise; historically the drag of a medium on the planets was the main argument against an aether, from Newton onward.",
+      "logic_and_evidence": "The Earth moves at 30 kilometres a second, a ten-thousandth of the critical speed. Superfluid helium flows past obstacles without resistance below its critical speed. The orbits of the planets bound the dissipative part of the medium’s action below one part in 10^15 of the force that holds each orbit (Chapter 8).",
+      "standing": "[Derived], given the carriage and the spectrum; [Conjecture], for the carriage; [Established], for the bound. Chapters 1 and 8.",
+      "chapters": "Chapters 1 and 8"
+    },
+    {
+      "number": 36,
+      "title": "The electron is a flat, flexible form that follows the edge null",
+      "group_section": "F.9 Postulates of clocks, light, relativity and mass",
+      "in_plain_words": "A solid ball carried in a swirling flow turns once for every four turns of the flow. A soft, flat disc held at its rims turns once, backward, for every two. The planets follow the first rule; the electron, a flexible disc, follows the second, and the two-to-one runs through everything known about its spin.",
+      "ime_cosmos": "A body carried by a swirl that turns at the rate Ω has two natural rates of spin. A rigid body of any shape averages the turning of all the lines through it and spins at the flow null, +Ω/4 , once in four periods with the flow, as George Jeffery showed (Jeffery, 1922); the planets, rigid near-spheres, are measured against this null. A flexible body gripped at its inner and outer rims turns with the lines that hold it, at the edge null, −Ω/2 , once in two periods and backward. The electron’s envelope reshapes itself with its state, from a sphere to a thinner and thinner ring as its circulation grows, and a flat, flexible form gripped at its rims is the body for which the edge null is the natural rule. On this reading the electron rides a swirl of the magnetic layer that turns twice for each turn of its envelope: its magnetism counts the swirl’s turns, its angular momentum the envelope’s, and its magnetic spin results from the difference. The edge relation acts in the swirl the electron rides at its own level, the magnetic layer acting on the electrostatic about the nucleus.",
+      "standard_physics": "The electron is a point particle; Dirac’s equation gives its spin of ℏ/2 and its g-factor of 2, and quantum electrodynamics gives the small excess g/2−1 to thirteen figures, with no picture of the electron’s shape (Dirac, 1928).",
+      "logic_and_evidence": "The two-to-one appears four times: spin ℏ/2 , half the unit of orbital motion; a magnetic moment of one Bohr magneton, so that g=2 ; the trembling motion of the electron at twice the Compton frequency; and the return of its state only after 720 degrees, which neutron interferometers showed in 1975 (Rauch et al., 1975). Flat rotating models of the electron reach g=2 by other roads: the charged, spinning solution of Kerr and Newman, whose gyromagnetic ratio Brandon Carter found to be 2 (Carter, 1968), and whose source for the electron is a ring of radius ℏ/2m_ec , and the circulating charge of David Hestenes (Hestenes, 1990). The electron’s electric dipole moment, below 4.1×10^−30 e cm (Roussy et al., 2023), allows a disc symmetric about its own plane.",
+      "standing": "[Derived], for the two nulls as kinematics; [Conjecture], for the electron; [Interpretive], for the mapping to its spin. Chapters 8, 12, 13 and 19.",
+      "chapters": "Chapters 8, 12, 13 and 19"
+    }
+  ],
+  "ledger": {
+    "edition": "Edition 3.1 (Illustrated, December 2026)",
+    "source_monograph": "IME_Cosmos_Edition3_1_Illustrated_Malik_2026.docx",
+    "summary_counts": {
+      "chapters": 23,
+      "postulates": 36,
+      "total_constraints": 76,
+      "met_as_stands": 20,
+      "met_after_revision": 34,
+      "met_total": 54,
+      "met_percent": 71,
+      "distinctive_predictions_note": "8 decisive predictions awaiting test (Mars/Venus frame dragging left explicitly [Open] per Revision R3)",
+      "open_obligations_note": "14 open obligations (after R3)",
+      "labeled_claims_approx": 480,
+      "revised_claims": 97,
+      "refined_claims": 19
+    },
+    "decisive_predictions": [
+      {
+        "Prediction": "Vertical round trip of light",
+        "IME": "7.0 × 10⁻¹⁰ on the ground; 0 in free fall; 3.1 × 10⁻¹¹ on the Moon",
+        "Standard": "About 10⁻¹⁹",
+        "Refuted by": "Null below 10⁻¹¹ with sag separated by material and length",
+        "If refuted": "Lorentz fallback; C68 lapses",
+        "C": "C11"
+      },
+      {
+        "Prediction": "Free fall of titanium against platinum",
+        "IME": "+1.56 × 10⁻¹⁵ in free fall for the specimens, three quarters of it with the whirlpool’s lift; +2.41 × 10⁻¹⁵ held",
+        "Standard": "0",
+        "Refuted by": "Null at 5 × 10⁻¹⁶, or the opposite sign",
+        "If refuted": "Push of ρ₀ on occupied room revised",
+        "C": "C10, C53"
+      },
+      {
+        "Prediction": "Graphite against diamond",
+        "IME": "+1.40 × 10⁻¹⁵ or −2.2 × 10⁻¹⁴",
+        "Standard": "0",
+        "Refuted by": "A null with σ at or below 2.1 × 10⁻¹⁶",
+        "If refuted": "Both readings revised",
+        "C": "C53"
+      },
+      {
+        "Prediction": "Held against free fall, one pair",
+        "IME": "Values in the ratio 1 + Cₘ: 1.5 for spheres, 1.544 for cells",
+        "Standard": "No difference",
+        "Refuted by": "Equal held and free values at 10⁻¹⁶",
+        "If refuted": "Added mass of the medium revised",
+        "C": "C53"
+      },
+      {
+        "Prediction": "Microwave against optical vertical cavities",
+        "IME": "Smaller signal in near-field resonators",
+        "Standard": "No signal in either",
+        "Refuted by": "Equal signals, both 7.0 × 10⁻¹⁰",
+        "If refuted": "Conjecture 21.1 revised",
+        "C": "C68"
+      },
+      {
+        "Prediction": "Co-rotation of the light carrier with the Earth",
+        "IME": "None",
+        "Standard": "None, apart from frame dragging",
+        "Refuted by": "Absolute Sagnac rate differs from the astronomical rotation",
+        "If refuted": "Absence of grip revised",
+        "C": "C5"
+      },
+      {
+        "Prediction": "Magnetic monopoles",
+        "IME": "None",
+        "Standard": "Predicted by unified theories",
+        "Refuted by": "Any confirmed detection",
+        "If refuted": "Charge as a sub-dimension of E revised",
+        "C": "Ch 4"
+      },
+      {
+        "Prediction": "Moons of slowly rotating, non-magnetic planets",
+        "IME": "Scarcer than the tidal ladder allows",
+        "Standard": "Set by tides",
+        "Refuted by": "Exomoon incidence independent of spin and magnetism",
+        "If refuted": "Azimuthal retention revised",
+        "C": "C63"
+      },
+      {
+        "Prediction": "Shadow of Sgr A*",
+        "IME": "Critical impact parameter 4.6 per cent larger than Kerr",
+        "Standard": "0 (Kerr)",
+        "Refuted by": "A shadow at the Kerr size to 2 per cent",
+        "If refuted": "",
+        "C": ""
+      },
+      {
+        "Prediction": "Drift of redshifts with time",
+        "IME": "The tightening history of Table 3.7",
+        "Standard": "The same",
+        "Refuted by": "A drift inconsistent with the tightening law",
+        "If refuted": "",
+        "C": ""
+      },
+      {
+        "Prediction": "Evolution of the dark energy",
+        "IME": "w evolving with structure; supervoid cold spots strong",
+        "Standard": "w = −1",
+        "Refuted by": "w = −1 to a per cent at every redshift",
+        "If refuted": "",
+        "C": ""
+      },
+      {
+        "Prediction": "Tau mass",
+        "IME": "1776.97 MeV from the Koide angle",
+        "Standard": "No prediction",
+        "Refuted by": "A tau mass outside 1776.97 ± 0.3 MeV",
+        "If refuted": "",
+        "C": ""
+      },
+      {
+        "Prediction": "Moving clocks of every kind",
+        "IME": "One factor, √(1 − w²/c²)",
+        "Standard": "The same",
+        "Refuted by": "A species-dependent kinematic shift",
+        "If refuted": "",
+        "C": ""
+      }
+    ],
+    "open_problems": [
+      {
+        "Rank": "1",
+        "Problem": "Gravitational field of a source moving through the plenum; preferred-frame parameters and gravitomagnetism; a dynamics of the whirlpool that keeps its variance positive",
+        "Constraints": "C8, C54",
+        "What would resolve it": "A derivation from the plenum’s equations giving α₂ below 2 × 10⁻⁹ and the observed frame dragging of the Earth"
+      },
+      {
+        "Rank": "2",
+        "Problem": "Sector separation of bound fields and free light",
+        "Constraints": "C11, C68",
+        "What would resolve it": "A field equation that draws the line, or a null vertical result (Lorentz fallback)"
+      },
+      {
+        "Rank": "3",
+        "Problem": "Magnitude of the vertical signal from the whirlpool’s velocity profile",
+        "Constraints": "C11",
+        "What would resolve it": "A derivation from the plenum’s equations, and the experiment of Table 23.9"
+      },
+      {
+        "Rank": "4",
+        "Problem": "A cosmology: the acoustic peaks from the boundary glow, the light elements, the law of the M and E share of the tightening drive",
+        "Constraints": "C19, C20",
+        "What would resolve it": ""
+      },
+      {
+        "Rank": "5",
+        "Problem": "Realisation of the translational channel: the electrostatic layer shares the translation of freely falling bodies",
+        "Constraints": "C57",
+        "What would resolve it": "A mechanism, and the predicted zero of the vertical signal in free fall confirmed"
+      },
+      {
+        "Rank": "6",
+        "Problem": "Physics at the cell scale: dispersion at teraelectronvolts, particle structure, holographic capacity, vacuum energy",
+        "Constraints": "C15, C21, C24, C26, C44",
+        "What would resolve it": "A cell dynamics that hides the lattice from photons of 10⁻²¹ m and gives the cells correlated states"
+      },
+      {
+        "Rank": "7",
+        "Problem": "A tensor mode of the plenum travelling at c",
+        "Constraints": "C56",
+        "What would resolve it": "Derivation of shear waves with two polarisations and the quadrupole formula"
+      },
+      {
+        "Rank": "8",
+        "Problem": "The update rule of the Bell correlations and the storage of joint states",
+        "Constraints": "C48",
+        "What would resolve it": "Derivation of the sequential update from the geometry of the grid"
+      },
+      {
+        "Rank": "9",
+        "Problem": "Strong fields: the throat and inner well under accretion and rotation; the ringdown; α at depths near one",
+        "Constraints": "C23",
+        "What would resolve it": ""
+      },
+      {
+        "Rank": "10",
+        "Problem": "The plenum’s frame and the frame of the microwave background",
+        "Constraints": "C7",
+        "What would resolve it": "The quasar dipole resolved, and a derivation of the relation"
+      },
+      {
+        "Rank": "11",
+        "Problem": "The weakness of gravity, G mν²/(ħc) = 6.3 × 10⁻⁵⁹",
+        "Constraints": "Ch 14",
+        "What would resolve it": "A derivation of G from the plenum’s parameters"
+      },
+      {
+        "Rank": "12",
+        "Problem": "Planetary torque of induction between tiers; the retrograde spin of Venus",
+        "Constraints": "C59, C60",
+        "What would resolve it": "A quantitative torque in the formation epoch; the sense of Venus’s spin"
+      },
+      {
+        "Rank": "13",
+        "Problem": "Derivation of the impedance lock from the coupling of the layers",
+        "Constraints": "C14a",
+        "What would resolve it": ""
+      },
+      {
+        "Rank": "14",
+        "Problem": "The quark masses, charges and mixing from a breaking of the cell’s symmetry; the electron’s g-factor from its edge-gripped envelope",
+        "Constraints": "C71",
+        "What would resolve it": ""
+      }
+    ],
+    "principal_formulae": [
+      {
+        "Result": "Dimension of charge",
+        "Formula": "[q] = √(E S); ε₀ dimensionless",
+        "Label": "Derived",
+        "Ch.": "2"
+      },
+      {
+        "Result": "Clocks, rods and light in the plenum",
+        "Formula": "Clock rate K−½; light speed c/K; K = exp(2U/c²)",
+        "Label": "Derived, given the ontology",
+        "Ch.": "3, 11, 17"
+      },
+      {
+        "Result": "Fractal dimension of base-13 layers",
+        "Formula": "D = 1",
+        "Label": "Derived",
+        "Ch.": "5"
+      },
+      {
+        "Result": "Shells of the rhombic dodecahedral cell",
+        "Formula": "N(k) = 10k² + 2; cumulative (2k + 1)(5k² + 5k + 3)/3",
+        "Label": "Derived",
+        "Ch.": "7"
+      },
+      {
+        "Result": "The complete clock law",
+        "Formula": "f/f₀ = K^−½ √(1 − w²/c²); one factor for every clock",
+        "Label": "Derived",
+        "Ch.": "3"
+      },
+      {
+        "Result": "The impedance lock",
+        "Formula": "ε = Kε₀, μ = Kμ₀; Z and α fixed",
+        "Label": "Supported",
+        "Ch.": "3, 11"
+      },
+      {
+        "Result": "The tightening plenum",
+        "Formula": "1 + z = √(K₀/Kₑ); H = ½ dlnK/dτ; a = √K",
+        "Label": "Derived; Conjecture as ontology",
+        "Ch.": "3, 9, 11"
+      },
+      {
+        "Result": "The dark star",
+        "Formula": "Throat at R = eGM/c²; escape cone sin ψ = 2eu e^−2u",
+        "Label": "Derived from the exterior; Conjecture",
+        "Ch.": "3, 6, 22"
+      },
+      {
+        "Result": "The mass-energy relation",
+        "Formula": "M_I = εμ Σ(Eₐ + Πₐ) + C_m ρ₀ V_ex",
+        "Label": "Derived",
+        "Ch.": "14"
+      },
+      {
+        "Result": "Circulation and magnetic moment",
+        "Formula": "Γ = mlh/me; μz = −mlμB",
+        "Label": "Derived",
+        "Ch.": "8"
+      },
+      {
+        "Result": "Aberration by an irrotational carrier",
+        "Formula": "Stokes (1845) recovered; Keplerian vortex excluded",
+        "Label": "Derived",
+        "Ch.": "11"
+      },
+      {
+        "Result": "Vacuum energy with a cell cut-off",
+        "Formula": "ρ = ħk⁴/(8π²c); excess 10⁵⁵, not 10¹²⁰",
+        "Label": "Derived",
+        "Ch.": "13"
+      },
+      {
+        "Result": "Mass as frequency",
+        "Formula": "1 kg corresponds to c²/h = 1.356 × 10⁵⁰ Hz",
+        "Label": "Established",
+        "Ch.": "14"
+      },
+      {
+        "Result": "Bell correlation on the grid",
+        "Formula": "E(θ) = −cos θ; S = 2√2; no signalling",
+        "Label": "Consistent",
+        "Ch.": "15"
+      },
+      {
+        "Result": "Weight from the isotropic whirlpool",
+        "Formula": "dP/dr = ρ₀v²/r with v² = Φ/r; g = Φ/r²",
+        "Label": "Derived",
+        "Ch.": "17"
+      },
+      {
+        "Result": "Whirlpool in tensor form",
+        "Formula": "Cᵢⱼ = (Φ/2r)(δᵢⱼ − nᵢnⱼ); ∇·C = −Φn/r²; energy πρ₀Φ(L² − R²) within the tier",
+        "Label": "Derived",
+        "Ch.": "17"
+      },
+      {
+        "Result": "Equality of the masses",
+        "Formula": "mg/mi = N mν/N mν = 1",
+        "Label": "Derived",
+        "Ch.": "18"
+      },
+      {
+        "Result": "Universality of free fall",
+        "Formula": "Every channel of energy couples equally, λₐ = 1, binding included",
+        "Label": "Derived",
+        "Ch.": "18"
+      },
+      {
+        "Result": "Push of the medium in free fall",
+        "Formula": "η = +ρ₀ Δ(1/ρ) free; +(1 + Cm) ρ₀ Δ(1/ρ) held; +1.56 × 10⁻¹⁵ (MICROSCOPE specimens)",
+        "Label": "Consistent",
+        "Ch.": "18"
+      },
+      {
+        "Result": "Dominance of formation",
+        "Formula": "D = ρ/ρ₀ = Mqm/Meff; D = 1 at 311 to 430 km",
+        "Label": "Derived",
+        "Ch.": "4, 17"
+      },
+      {
+        "Result": "Plenum density as a response coefficient",
+        "Formula": "ρ₀ = ε₀E₀²/c² = ε₀B₀², mass equivalent of the field E₀ = cB₀; valence plasma 16.4 eV",
+        "Label": "Derived in form; electrostatic reading Refined",
+        "Ch.": "17, 18"
+      },
+      {
+        "Result": "Perihelion of Mercury",
+        "Formula": "Exponential index: β = γ = 1, 42.98″ per century",
+        "Label": "Derived",
+        "Ch.": "18"
+      },
+      {
+        "Result": "Venus spin against the entrainment null",
+        "Formula": "3.70 × the null of four orbital periods",
+        "Label": "Derived",
+        "Ch.": "19"
+      },
+      {
+        "Result": "Tidal ladder",
+        "Formula": "Ξ = Hill radius over body radius, set by density and distance alone; thresholds 0.874, 1, 1.69, 2.04",
+        "Label": "Derived",
+        "Ch.": "19"
+      },
+      {
+        "Result": "Vertical round trip of light",
+        "Formula": "tv/th ≃ 1 + ve²/c² = 1 + U/c²: 7.0 × 10⁻¹⁰",
+        "Label": "Conjecture",
+        "Ch.": "11, 18, 21"
+      }
+    ],
+    "new_physics_bounds": [
+      {
+        "Bound": "Scalar coupling of gravity to nuclear magnetic moments",
+        "Value": "χ below 3.4 × 10⁻¹⁵",
+        "From": "MICROSCOPE titanium and platinum",
+        "Ch.": "18"
+      },
+      {
+        "Bound": "Coupling of gravity to aligned nuclear spins",
+        "Value": "below 9 × 10⁻⁵",
+        "From": "Spin-polarised free-fall tests",
+        "Ch.": "18"
+      },
+      {
+        "Bound": "Velocity dependence of the gravitational field of the plenum",
+        "Value": "below 3 × 10⁻¹⁵",
+        "From": "Preferred-frame α₂",
+        "Ch.": "18"
+      },
+      {
+        "Bound": "Constituent of a condensate whose sound is light",
+        "Value": "above 3.7 × 10²⁰ eV; healing length below 3.8 × 10⁻²⁸ m",
+        "From": "Time of flight of GRB 221009A",
+        "Ch.": "8"
+      },
+      {
+        "Bound": "Response of bound electromagnetic energy to the whirlpool’s vertical profile",
+        "Value": "below 1.3 × 10⁻¹² (Coulomb), about 3 × 10⁻¹¹ (transverse)",
+        "From": "MICROSCOPE with the energy argument of Haugan",
+        "Ch.": "21"
+      },
+      {
+        "Bound": "Independence of cell states",
+        "Value": "6 × 10¹³³ cells against 3 × 10¹²² bits: at most one in 10¹¹ free",
+        "From": "Holographic bound",
+        "Ch.": "13"
+      },
+      {
+        "Bound": "Separation of cell and optical scales",
+        "Value": "(a/λ)² = 6 × 10⁻²⁴ at optical wavelengths",
+        "From": "Isotropy of light",
+        "Ch.": "11"
+      }
+    ],
+    "principal_revisions": [
+      {
+        "Claim in the papers": "ρ₀ equals ε₀ literally, 8.854 × 10⁻¹² kg m⁻³",
+        "Statement now": "ρ₀ = ε₀E₀²/c² = ε₀B₀², a relation of role: the mass equivalent of a postulated field E₀ = cB₀ = 2.998 × 10⁸ V/m (B₀ = 1 T)",
+        "Ch.": "2, 18"
+      },
+      {
+        "Claim in the papers": "Knotting threshold 1.2 × 10¹⁴ T",
+        "Statement now": "1.2 × 10⁸ T, (√α/π) times the Schwinger field",
+        "Ch.": "2"
+      },
+      {
+        "Claim in the papers": "The rate of time is the rate of the electromagnetic carrier",
+        "Statement now": "Clocks at the half power of the index, as Pound and Snider require at more than 130σ",
+        "Ch.": "3"
+      },
+      {
+        "Claim in the papers": "Light faster in a compressed plenum",
+        "Statement now": "Slower, as the Shapiro delay requires",
+        "Ch.": "5, 11"
+      },
+      {
+        "Claim in the papers": "π = 22/7 in physical law",
+        "Statement now": "π itself, as the electron’s magnetic moment requires",
+        "Ch.": "7"
+      },
+      {
+        "Claim in the papers": "A cosmos 836,000 light years across; void index 4.29c",
+        "Statement now": "A larger cosmos, and an index that changes ε and μ together, as distances and α require",
+        "Ch.": "9"
+      },
+      {
+        "Claim in the papers": "Light at c/2 beyond the heliopause",
+        "Statement now": "c beyond the heliopause, as Voyager 1’s light time shows",
+        "Ch.": "11"
+      },
+      {
+        "Claim in the papers": "Discreteness only at the absorber",
+        "Statement now": "Discreteness belongs to the light, as single-photon anticorrelation shows at 377σ",
+        "Ch.": "12"
+      },
+      {
+        "Claim in the papers": "Base unit of 0.0968 eV as the neutrino mass",
+        "Statement now": "A unit of energy; as a neutrino mass it breaks the cosmological sum",
+        "Ch.": "13"
+      },
+      {
+        "Claim in the papers": "Mass a conserved count",
+        "Statement now": "Mass changes in binding; the count is a count of energy",
+        "Ch.": "13"
+      },
+      {
+        "Claim in the papers": "Mqm = V ρunc, 20 per cent below the catalogued mass",
+        "Statement now": "Mqm = V ρ̄ = 5.9722 × 10²⁴ kg",
+        "Ch.": "14"
+      },
+      {
+        "Claim in the papers": "Bell correlations as a sawtooth",
+        "Statement now": "−cos θ, by a sequential update on the grid",
+        "Ch.": "15"
+      },
+      {
+        "Claim in the papers": "Gravity from a swirl about one axis",
+        "Statement now": "Cylindrical, not central; the isotropic whirlpool on spherical shells (Huygens)",
+        "Ch.": "17"
+      },
+      {
+        "Claim in the papers": "Redshift as the signature of an in-fall",
+        "Statement now": "The redshift measures the index K; the whirlpool circulates",
+        "Ch.": "3, 17"
+      },
+      {
+        "Claim in the papers": "A linear index of refraction to second order",
+        "Statement now": "β = 2 revised; the exponential index K",
+        "Ch.": "18"
+      },
+      {
+        "Claim in the papers": "Venus nodal drift 0.169 mas/yr",
+        "Statement now": "That is the gyroscope rate; the node is 0.68 mas/yr",
+        "Ch.": "18"
+      },
+      {
+        "Claim in the papers": "Collapsed gravity at Venus; magnetic drive of spins today",
+        "Statement now": "Weight from the count, 8.870 m s⁻²; spin by tides; rotation coupled by induction",
+        "Ch.": "19"
+      },
+      {
+        "Claim in the papers": "ΩPIP within 8.8 per cent of the Earth’s rotation; bow-wave β = 3.9 × 10⁻³",
+        "Statement now": "Seventeen times the rotation, the whirlpool’s angular velocity at the ground; no bow wave at the Earth, which the Sun’s whirlpool carries",
+        "Ch.": "20"
+      },
+      {
+        "Claim in the papers": "Coriolis effect as the shear of a co-rotating plenum",
+        "Statement now": "The inertia of the air against the non-rotating electrostatic layer",
+        "Ch.": "20"
+      },
+      {
+        "Claim in the papers": "Heat reaches the Earth as solar torque",
+        "Statement now": "Sunlight, a wave of the medium, carries it; the Moon heats without air",
+        "Ch.": "20"
+      },
+      {
+        "Claim in the papers": "The weak equivalence principle both a theorem and violated",
+        "Statement now": "Equality of masses a theorem; universal free fall violated",
+        "Ch.": "21"
+      },
+      {
+        "Claim in the papers": "The informational layer is the superfluid that carries light",
+        "Statement now": "The electrostatic layer carries light and keeps the frame of rotation and of clocks; the informational layer the grid, the count and the order of events",
+        "Ch.": "3, 4, 8"
+      },
+      {
+        "Claim in the papers": "Redshift as refractive braking; light at 4.29c in the voids",
+        "Statement now": "Redshift by a plenum that tightens in time; 4.29c is the speed of light of the epoch z = 1.07",
+        "Ch.": "3, 9, 11"
+      },
+      {
+        "Claim in the papers": "The cosmological constant without an account",
+        "Statement now": "The non-fading part of the tightening law: uniform formatting energy, with taut walls and loose voids",
+        "Ch.": "3"
+      },
+      {
+        "Claim in the papers": "Magnetised compact objects with surfaces",
+        "Statement now": "Dark stars with a throat and an inner well",
+        "Ch.": "3, 6, 22"
+      },
+      {
+        "Claim in the papers": "The microwave background as the glow of a formatting front",
+        "Statement now": "The glow of the boundary of the formatted cosmos, beyond all clusters",
+        "Ch.": "5, 9"
+      },
+      {
+        "Claim in the papers": "The slowing of moving clocks with free coefficients",
+        "Statement now": "The complete clock law, derived, with no free coefficient",
+        "Ch.": "3"
+      },
+      {
+        "Claim in the papers": "Quark flavours as axes of the cell, Speculative",
+        "Statement now": "A geometry of flavour with two supported and two negative tests",
+        "Ch.": "13"
+      }
+    ],
+    "constraint_tables": {
+      "Table 23.1. Constraints on the medium and light.": [
+        {
+          "No.": "C1",
+          "Constraint": "Coupling of matter to the medium non-dissipative to about 10⁻¹⁵",
+          "Standing": "Met: the electrostatic layer a superfluid; dissipative coupling at most 10⁻¹⁵",
+          "Ch.": "1, 8"
+        },
+        {
+          "No.": "C2",
+          "Constraint": "Aberration of 20.49″ survives",
+          "Standing": "Met: derived for an irrotational carrier",
+          "Ch.": "1, 11"
+        },
+        {
+          "No.": "C3",
+          "Constraint": "Fresnel coefficient 1 − 1/n² recovered",
+          "Standing": "Met: derived to first order, with dispersion term",
+          "Ch.": "1, 11"
+        },
+        {
+          "No.": "C4",
+          "Constraint": "Horizontal anisotropy below 2 × 10⁻¹⁸",
+          "Standing": "Prediction: irrotational co-motion leaves a residual of 9 × 10⁻¹⁸, the same in both horizontal directions; null under compensation",
+          "Ch.": "1, 11"
+        },
+        {
+          "No.": "C5",
+          "Constraint": "Light carrier co-rotates with the Earth’s spin by less than about 7 per cent",
+          "Standing": "Prediction: no co-rotation, by absence of tangential grip; absolute Sagnac test proposed",
+          "Ch.": "1, 8, 20"
+        },
+        {
+          "No.": "C6",
+          "Constraint": "No entrainment by rotating or massive laboratory bodies",
+          "Standing": "Met: no tangential grip on a superfluid",
+          "Ch.": "1, 8"
+        },
+        {
+          "No.": "C7",
+          "Constraint": "Relation of the medium’s rest frame to the frame of the microwave background",
+          "Standing": "Open: two-frame Conjecture 8.3, Speculative; quasar dipole a test",
+          "Ch.": "1, 8, 9"
+        },
+        {
+          "No.": "C13",
+          "Constraint": "Kinematic slowing of clocks by γ to 2.3 × 10⁻⁹",
+          "Standing": "Met: Larmor-Lorentz mechanism in the frame of co-motion",
+          "Ch.": "3"
+        },
+        {
+          "No.": "C15",
+          "Constraint": "No dispersion linear in energy below ten Planck energies",
+          "Standing": "Open: consistent for a continuum carrier; cells visible at teraelectronvolts",
+          "Ch.": "3, 11"
+        },
+        {
+          "No.": "C24",
+          "Constraint": "Isotropy of light to 10⁻¹⁷ excludes cell-by-cell relay",
+          "Standing": "Open at high order: wave on coupled cells isotropic at leading order, (a/λ)² = 6 × 10⁻²⁴ optically",
+          "Ch.": "7, 11"
+        },
+        {
+          "No.": "C27",
+          "Constraint": "Constituent of the condensate above 3.7 × 10²⁰ eV if light is its sound",
+          "Standing": "Met after revision: counting cell is not the constituent",
+          "Ch.": "8"
+        },
+        {
+          "No.": "C28",
+          "Constraint": "Limiting speed of matter equals the local speed of light",
+          "Standing": "Met: common plenum index for matter and light",
+          "Ch.": "8, 11"
+        },
+        {
+          "No.": "C36",
+          "Constraint": "Speed of light beyond the heliopause equals c (Voyager 1)",
+          "Standing": "Met after revision: the interstellar step to c/2 revised; light keeps c",
+          "Ch.": "11"
+        },
+        {
+          "No.": "C37",
+          "Constraint": "Aberration follows the observer’s velocity in every direction",
+          "Standing": "Met after revision: Keplerian co-moving vortex excluded; irrotational carrier required",
+          "Ch.": "11"
+        },
+        {
+          "No.": "C38",
+          "Constraint": "No redshift floor; Andromeda blueshifted",
+          "Standing": "Met after revision: static index as the cause of redshift excluded",
+          "Ch.": "11"
+        }
+      ],
+      "Table 23.2. Constraints on gravity.": [
+        {
+          "No.": "C8",
+          "Constraint": "Preferred-frame parameters α₁ below 4 × 10⁻⁵, α₂ below 2 × 10⁻⁹",
+          "Standing": "Open, the principal structural problem: reactive term isotropic and velocity-free (Derived); field of moving masses not shown",
+          "Ch.": "1, 18"
+        },
+        {
+          "No.": "C9",
+          "Constraint": "Reproduce general relativity wherever it is tested",
+          "Standing": "Met in the weak field: the exponential index gives β = γ = 1",
+          "Ch.": "1, 11"
+        },
+        {
+          "No.": "C10",
+          "Constraint": "Universality of free fall to 10⁻¹⁵",
+          "Standing": "Prediction: +1.56 × 10⁻¹⁵ for the MICROSCOPE specimens in free fall, at 1.1σ; three quarters of it if the whirlpool’s lift acts",
+          "Ch.": "1, 18"
+        },
+        {
+          "No.": "C11",
+          "Constraint": "Round trip of light, vertical against horizontal",
+          "Standing": "Prediction: 7.0 × 10⁻¹⁰ on the ground from the whirlpool’s vertical profile (Conjecture; derivation Open), 0 in free fall; price stated as C68; Lorentz fallback if null",
+          "Ch.": "1, 11, 18, 21"
+        },
+        {
+          "No.": "C12",
+          "Constraint": "Clock slowing U/c² to 2.5 × 10⁻⁵, universal, no magnetic term",
+          "Standing": "Met after revision: clocks at the half power of the locality index K; dipole term excluded",
+          "Ch.": "3"
+        },
+        {
+          "No.": "C14",
+          "Constraint": "Coefficient of the index fixed at 2 to 2.3 × 10⁻⁵",
+          "Standing": "Met: n = 1 + 2U/c²",
+          "Ch.": "3"
+        },
+        {
+          "No.": "C16",
+          "Constraint": "Speed of gravity equal to c to a few × 10⁻¹⁵",
+          "Standing": "Met: speed consistent; polarisation carried to C56",
+          "Ch.": "3, 18"
+        },
+        {
+          "No.": "C45",
+          "Constraint": "Inertial, passive and active mass coincide; self-energy gravitates; kilogram by weighing and counting agree",
+          "Standing": "Met after revision: Mqm = Vρ̄, the catalogued mass",
+          "Ch.": "14"
+        },
+        {
+          "No.": "C50",
+          "Constraint": "Gravity spherically symmetric: polar and retrograde orbits obey the same Φ",
+          "Standing": "Met after revision: swirl about one axis revised; the isotropic whirlpool on spherical shells (Huygens) gives g toward the centre (Derived); net swirl below 10⁻⁸",
+          "Ch.": "17"
+        },
+        {
+          "No.": "C51",
+          "Constraint": "Free fall stress-free; no gravitational shading",
+          "Standing": "Met: push on every cell in proportion to count",
+          "Ch.": "17"
+        },
+        {
+          "No.": "C52",
+          "Constraint": "A medium carrying gravity stores at least g²/8πG",
+          "Standing": "Met after revision: ρ₀ not the reservoir; condensate consistent",
+          "Ch.": "17"
+        },
+        {
+          "No.": "C53",
+          "Constraint": "η(Ti, Pt) = (−1.5 ± 2.7) × 10⁻¹⁵; electrostatic and binding energy gravitate",
+          "Standing": "Met: grip by count (energy) derived, every channel coupling equally; other grips excluded by 10¹¹ to 10¹⁴; free neutrons fall with g, two routes Open",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C54",
+          "Constraint": "Frame dragging: GP-B, LAGEOS and LARES, pulsars",
+          "Standing": "Open: Earth by construction; Mars and Venus not predicted until the azimuthal channel is derived",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C55",
+          "Constraint": "γ − 1 below 2.3 × 10⁻⁵; Mercury 42.98″ per century",
+          "Standing": "Met after revision: linear index (β = 2) revised; the exponential index K gives β = γ = 1",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C56",
+          "Constraint": "Gravitational waves at c; tensor polarisation favoured; binary pulsar decay",
+          "Standing": "Open: speed consistent, no dipole radiation derived; tensor shear mode not shown",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C57",
+          "Constraint": "No horizontal anisotropy from the Earth’s motion through the Sun’s whirlpool or the Galaxy",
+          "Standing": "Open: the electrostatic layer must share the translation of freely falling bodies (Derived as a requirement; Conjecture after Stokes); realisation not shown",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C58",
+          "Constraint": "Free fall independent of spin direction and rotor spin",
+          "Standing": "Prediction: rotor null (Barnett gate); coupling to aligned spins bounded at 9 × 10⁻⁵, tests proposed",
+          "Ch.": "18"
+        },
+        {
+          "No.": "C68",
+          "Constraint": "Bound electromagnetic energy may feel the whirlpool’s vertical profile at most 1.3 × 10⁻¹² as strongly as free light",
+          "Standing": "Open: requirement Derived; sector separation Conjecture 21.1; mechanism not shown",
+          "Ch.": "21"
+        }
+      ],
+      "Table 23.3. Constraints from cosmology.": [
+        {
+          "No.": "C17",
+          "Constraint": "Microwave background a blackbody to 50 ppm; temperature rising as 1 + z",
+          "Standing": "Met after revision: glow of the formatted boundary, a cavity spectrum carried through the tightening (Table 23.6)",
+          "Ch.": "5, 9"
+        },
+        {
+          "No.": "C18",
+          "Constraint": "Supernova light curves stretched by (1 + z)^1.003",
+          "Standing": "Met after revision: the tightening plenum, identical to expansion (Table 23.6)",
+          "Ch.": "3, 5, 11"
+        },
+        {
+          "No.": "C19",
+          "Constraint": "Helium-4 near 24.5 per cent, deuterium near 2.5 × 10⁻⁵",
+          "Standing": "Open: not addressed",
+          "Ch.": "5"
+        },
+        {
+          "No.": "C20",
+          "Constraint": "Acoustic peaks of the microwave anisotropy",
+          "Standing": "Open: not addressed",
+          "Ch.": "5"
+        },
+        {
+          "No.": "C22",
+          "Constraint": "Clustering of dimension about 1.2 on small scales; homogeneity above 100 Mpc",
+          "Standing": "Met after revision: base-13 layers of dimension 1 consistent; a disc of matter, if cosmic, must be thicker than the region surveyed",
+          "Ch.": "6, 9"
+        },
+        {
+          "No.": "C23",
+          "Constraint": "Compact objects without surface bursts or glow; Kerr ringdowns",
+          "Standing": "Prediction: the throat and the inner well, no surface; shadow 4.6 per cent larger than Kerr’s (Table 23.6)",
+          "Ch.": "3, 6, 22"
+        },
+        {
+          "No.": "C26",
+          "Constraint": "Vacuum density at most about 6 × 10⁻²⁷ kg m⁻³",
+          "Standing": "Open: cell cut-off lowers the excess from 10¹²⁰ to 10⁵⁵; Volovik self-tuning consistent by analogy",
+          "Ch.": "7, 8, 13"
+        },
+        {
+          "No.": "C29",
+          "Constraint": "Geometric distances far beyond 836,000 light years",
+          "Standing": "Met after revision: 836,000 ly radius revised to geometric distances",
+          "Ch.": "9"
+        },
+        {
+          "No.": "C30",
+          "Constraint": "No matched circles inside the last-scattering distance",
+          "Standing": "Met after revision: the boundary of the formatted cosmos at the last-scattering distance",
+          "Ch.": "9"
+        },
+        {
+          "No.": "C31",
+          "Constraint": "Fine-structure constant fixed to 10⁻⁶ in distant gas",
+          "Standing": "Met after revision: index changes ε and μ together",
+          "Ch.": "9, 11"
+        },
+        {
+          "No.": "C32",
+          "Constraint": "Intergalactic fields below a few nG; global vorticity below 7.6 × 10⁻¹⁰ H",
+          "Standing": "Met after revision: no cosmic field presses the matter; the pinch acts on the taut plenum",
+          "Ch.": "9"
+        }
+      ],
+      "Table 23.4. Constraints on matter and the quantum.": [
+        {
+          "No.": "C21",
+          "Constraint": "No dispersion or particle structure at the cell scale",
+          "Standing": "Open: cell ladder from 0.76 TeV must be suppressed",
+          "Ch.": "6, 13"
+        },
+        {
+          "No.": "C25",
+          "Constraint": "Physical π equals mathematical π to 10⁻¹²",
+          "Standing": "Met after revision: 22/7 revised; π itself",
+          "Ch.": "7"
+        },
+        {
+          "No.": "C39",
+          "Constraint": "A single emission registers at one detector only",
+          "Standing": "Met after revision: absorber-only discreteness revised; photon a quantum of a plenum mode",
+          "Ch.": "12"
+        },
+        {
+          "No.": "C40",
+          "Constraint": "Energy hν and momentum h/λ in every event",
+          "Standing": "Met after revision: energy by concentration revised to hν",
+          "Ch.": "12"
+        },
+        {
+          "No.": "C41",
+          "Constraint": "Interference of molecules of 25,000 u",
+          "Standing": "Met: the plenum does not record paths of moving matter",
+          "Ch.": "12"
+        },
+        {
+          "No.": "C42",
+          "Constraint": "Neutrino masses sum below 0.12 eV",
+          "Standing": "Met after revision: base unit is a unit of energy, not a neutrino mass",
+          "Ch.": "13"
+        },
+        {
+          "No.": "C43",
+          "Constraint": "Mass changes in binding, fusion and annihilation",
+          "Standing": "Met after revision: count is a count of energy",
+          "Ch.": "13"
+        },
+        {
+          "No.": "C44",
+          "Constraint": "Holographic capacity of about 3 × 10¹²² bits",
+          "Standing": "Open: 6 × 10¹³³ cells cannot have independent states",
+          "Ch.": "13"
+        },
+        {
+          "No.": "C48",
+          "Constraint": "Bell-CHSH violated loophole-free; correlation −cos θ",
+          "Standing": "Open in derivation: sawtooth revised; sequential grid (Hypothesis 15.1) consistent, update rule inserted",
+          "Ch.": "15"
+        },
+        {
+          "No.": "C49",
+          "Constraint": "Correlating influence faster than 10⁴ c; moving analysers",
+          "Standing": "Met: instantaneous update in the plenum frame",
+          "Ch.": "15"
+        }
+      ],
+      "Table 23.5. Constraints from the Sun, the planets and the atmosphere.": [
+        {
+          "No.": "C33",
+          "Constraint": "Disc thickness H/R equals σ/v, independent of field",
+          "Standing": "Met after revision: rotation keeps the matter thin; the pinch holds the plane",
+          "Ch.": "10"
+        },
+        {
+          "No.": "C34",
+          "Constraint": "Magnetic force perpendicular to the field",
+          "Standing": "Met after revision: the dipole, drawn out along the plane, pinches as a toroidal current sheet",
+          "Ch.": "10"
+        },
+        {
+          "No.": "C35",
+          "Constraint": "Disc and orbit orientations not tied to galactic motion",
+          "Standing": "Met after revision: orientation by the field at birth Supported",
+          "Ch.": "10"
+        },
+        {
+          "No.": "C46",
+          "Constraint": "The Earth compressed and centrally condensed",
+          "Standing": "Met after revision: g(r) from the count enclosed, as PREM",
+          "Ch.": "14"
+        },
+        {
+          "No.": "C47",
+          "Constraint": "The Earth’s spin braked by tides",
+          "Standing": "Met after revision: torque balance of 6 × 10¹⁷ N m revised; rotation coupled by induction",
+          "Ch.": "14, 19"
+        },
+        {
+          "No.": "C59",
+          "Constraint": "Solar torque on the Earth’s dipole at most 1 per cent of tidal",
+          "Standing": "Met after revision: present magnetic drive revised to coupling; induction between tiers Established in kind",
+          "Ch.": "19"
+        },
+        {
+          "No.": "C60",
+          "Constraint": "Venus: Φ, hydrostatic atmosphere, no dipole, 243.02 d retrograde",
+          "Standing": "Met after revision: weight from the count, g = 8.870 m s⁻²; spin 3.70 × the entrainment null Derived; retrograde sense Open",
+          "Ch.": "19"
+        },
+        {
+          "No.": "C61",
+          "Constraint": "Dipole against rotation across six planets; Mars, Mercury and Ganymede",
+          "Standing": "Met: consistent, not decisive; a magnet needs a convecting conductor, whatever its spin (three resultants)",
+          "Ch.": "19"
+        },
+        {
+          "No.": "C62",
+          "Constraint": "n² ladder no better than random (p = 0.21)",
+          "Standing": "Met after revision: pattern only",
+          "Ch.": "19"
+        },
+        {
+          "No.": "C63",
+          "Constraint": "No moons at Mercury and Venus",
+          "Standing": "Prediction: retention by the azimuthal channel beyond the tidal ladder, Conjecture; exomoon test",
+          "Ch.": "19"
+        },
+        {
+          "No.": "C64",
+          "Constraint": "Coriolis effect in vacuum; Earth’s rotation constant to parts per billion",
+          "Standing": "Met after revision: co-rotating shear revised; inertia against the electrostatic layer Consistent",
+          "Ch.": "20"
+        },
+        {
+          "No.": "C65",
+          "Constraint": "Monsoons follow the Sun’s declination",
+          "Standing": "Met after revision: co-motion leaves no bow wave; the seasons follow sunlight",
+          "Ch.": "20"
+        },
+        {
+          "No.": "C66",
+          "Constraint": "Polar pressure about 1,000 hPa; seasonal gravity 10⁻⁸ m s⁻²",
+          "Standing": "Met after revision: held by its own pressure under the whirlpool’s weight",
+          "Ch.": "20"
+        },
+        {
+          "No.": "C67",
+          "Constraint": "Sunlight carries 1,360.8 W m⁻²; the Moon heats without air",
+          "Standing": "Met after revision: sunlight, a wave of the medium, carries the heat",
+          "Ch.": "20"
+        }
+      ],
+      "Table 23.6. Constraints added, and standings changed, by the papers on clocks, light, general relativity and mass and energy.": [
+        {
+          "No.": "C13a",
+          "Constraint": "East-west difference of flying clocks, 332 ± 12 ns",
+          "Standing": "Met as the framework stands: a non-rotating electrostatic layer predicts 315 ± 31 ns; co-rotation excluded by 11.5σ",
+          "Ch.": "3"
+        },
+        {
+          "No.": "C14a",
+          "Constraint": "Fine-structure constant independent of depth to about 10⁻⁸ of U/c² and of epoch to about 10⁻⁶",
+          "Standing": "Met as the framework stands: the impedance lock (Supported; derivation Open)",
+          "Ch.": "3, 11"
+        },
+        {
+          "No.": "C14b",
+          "Constraint": "Cosmological redshift with distant processes stretched by exactly 1 + z",
+          "Standing": "Met after revision: the tightening plenum, identical to expansion with a = √K",
+          "Ch.": "3, 11"
+        },
+        {
+          "No.": "C14c",
+          "Constraint": "Static index difference between walls and voids below about 10⁻⁵",
+          "Standing": "Met as the framework stands: differential tautness acts through the rate of tightening",
+          "Ch.": "3"
+        },
+        {
+          "No.": "C70",
+          "Constraint": "Three generations of two quark flavours, three colours, three light neutrinos",
+          "Standing": "Met as the framework stands, as counting: six face axes of the cell in three perpendicular pairs",
+          "Ch.": "13"
+        },
+        {
+          "No.": "C71",
+          "Constraint": "Koide’s relation for the charged leptons to 5 × 10⁻⁶; lepton mixing near tribimaximal",
+          "Standing": "Distinctive prediction: leptons at the angles of the cell, tau mass 1776.97 MeV (Speculative); quarks not reproduced",
+          "Ch.": "13"
+        },
+        {
+          "No.": "C72",
+          "Constraint": "Independent forms stable; supported forms change lifetime with their support",
+          "Standing": "Met as the framework stands: three ways of existing (Interpretive)",
+          "Ch.": "3, 13"
+        },
+        {
+          "No.": "C73",
+          "Constraint": "Sectors of matter communicate at c: 2.5 × 10⁻⁷ by weighing energy, 10⁻¹¹ to 10⁻¹³ in free fall",
+          "Standing": "Met as the framework stands: one communication speed (Theorem 14.1) and the Laue balance",
+          "Ch.": "14"
+        },
+        {
+          "No.": "C17",
+          "Constraint": "Microwave background a blackbody to 50 ppm, temperature rising as 1 + z",
+          "Standing": "Changed: met after revision, the glow of the formatted boundary carried through the tightening (boundary a Conjecture)",
+          "Ch.": "5, 9"
+        },
+        {
+          "No.": "C18",
+          "Constraint": "Supernova light curves stretched by 1 + z",
+          "Standing": "Changed: met after revision, the tightening plenum",
+          "Ch.": "3, 5"
+        },
+        {
+          "No.": "C23",
+          "Constraint": "Compact objects without surface bursts, glow or echoes",
+          "Standing": "Changed: distinctive prediction, the throat and the inner well, with a shadow 4.6 per cent larger than Kerr’s",
+          "Ch.": "3, 6, 22"
+        },
+        {
+          "No.": "C30",
+          "Constraint": "No matched circles inside the last-scattering distance",
+          "Standing": "Unchanged class: the boundary now placed at that distance",
+          "Ch.": "9"
+        },
+        {
+          "No.": "C31",
+          "Constraint": "Fine-structure constant fixed to 10⁻⁶ in distant gas",
+          "Standing": "Unchanged class: the impedance lock",
+          "Ch.": "3, 9, 11"
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "ime-cosmos-edition3",
+      "title": "IME Cosmos: One Medium, Three Levels, and the Physics of the Plenum (Edition 3.1, Illustrated)",
+      "authors": "Dr Satinder Singh Malik",
+      "year": "2026",
+      "abstract": "Edition 3.1 (December 2026, updated from November 2026 Edition 3) of the Info-Magneto-Electrostatic (IME) Cosmos monograph (23 chapters, 36 postulates, 76 empirical constraints, 8 decisive predictions, 14 open obligations). Develops a unified plenum physics governed by 'M controls E according to I', deriving weight without G, the weak equivalence principle as a counting theorem, clock slowing and sequence-rate cosmology in an impedance-locked tightening plenum, dark stars, and quantum ontology.",
+      "doi": "10.5281/zenodo.25175283",
+      "doi_url": "https://doi.org/10.5281/zenodo.25175283",
+      "external_url": "https://doi.org/10.5281/zenodo.25175283",
+      "source_file": "IME_Cosmos_Edition3_1_Illustrated_Malik_2026_light.pdf",
+      "download_url": "files/ime-cosmos-edition3.pdf",
+      "status": "published",
+      "published_at": "2026-11-12T00:00:00+00:00",
+      "release_date": "2026-12-14",
+      "word_count": 374743,
+      "equation_count": 2456
+    }
+  ],
+  "lectures": {
+    "channel": "UCroLHPZXkSzCarnrwfPrSWg",
+    "playlist": "PLQch_V0fjvcA",
+    "starter": "PLTjNGCtOCjJg",
+    "checked": "2026-12-15",
+    "featured": [
+      "gravity",
+      "orbit",
+      "fractal",
+      "plenum",
+      "light",
+      "ledger",
+      "architecture",
+      "stars",
+      "duality"
+    ],
+    "videos": [
+      {
+        "id": "p5Q2IxFD6MA",
+        "title": "Gravity, mass and time",
+        "label": "Prologue",
+        "chapter": 0,
+        "postulate": 1,
+        "duration": "8:15",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "pBN2Ny4luZ4",
+        "title": "What remains in a vacuum?",
+        "label": "Introduction",
+        "chapter": 1,
+        "postulate": 1,
+        "duration": "25:06",
+        "collection": "course",
+        "on_playlist": false
+      },
+      {
+        "id": "63TvoFGriCE",
+        "title": "What is space made of?",
+        "label": "Lecture 02",
+        "chapter": 1,
+        "postulate": 2,
+        "duration": "25:51",
+        "collection": "course",
+        "art": "plenum",
+        "on_playlist": true
+      },
+      {
+        "id": "mVCa4fDvwL0",
+        "title": "What are dimensions?",
+        "label": "Lecture 03",
+        "chapter": 2,
+        "postulate": 5,
+        "duration": "15:24",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "8xR2YkZLzbM",
+        "title": "The nature of space and time",
+        "label": "Lecture 04",
+        "chapter": 3,
+        "postulate": 6,
+        "duration": "26:44",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "ZRCrSLmjHkc",
+        "title": "The three constituents of IME",
+        "label": "Lecture 05",
+        "chapter": 4,
+        "postulate": 3,
+        "duration": "18:51",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "QUel1vdKRek",
+        "title": "How did the cosmos form?",
+        "label": "Lecture 06",
+        "chapter": 5,
+        "postulate": 23,
+        "duration": "17:33",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "uo-WUvtWWUA",
+        "title": "Is the universe fractal?",
+        "label": "Lecture 07",
+        "chapter": 6,
+        "postulate": 8,
+        "duration": "14:54",
+        "collection": "course",
+        "art": "fractal",
+        "on_playlist": true
+      },
+      {
+        "id": "CFzJvaE0PEk",
+        "title": "The cell of space",
+        "label": "Lecture 08",
+        "chapter": 7,
+        "postulate": 7,
+        "duration": "12:28",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "MEcEQbURTC4",
+        "title": "What is a superfluid plenum?",
+        "label": "Lecture 09",
+        "chapter": 8,
+        "postulate": 10,
+        "duration": "22:59",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "j6SKY_vq3ng",
+        "title": "The shape of the cosmos",
+        "label": "Lecture 10",
+        "chapter": 9,
+        "postulate": 24,
+        "duration": "16:15",
+        "collection": "course",
+        "art": "architecture",
+        "on_playlist": true
+      },
+      {
+        "id": "JtR0cIK4ocg",
+        "title": "Why do planets orbit in one plane?",
+        "label": "Lecture 11",
+        "chapter": 10,
+        "postulate": 21,
+        "duration": "13:54",
+        "collection": "course",
+        "art": "stars",
+        "on_playlist": false
+      },
+      {
+        "id": "QX6d-8GZ_zk",
+        "title": "What is light?",
+        "label": "Lecture 12",
+        "chapter": 11,
+        "postulate": 12,
+        "duration": "23:03",
+        "collection": "course",
+        "art": "light",
+        "on_playlist": true
+      },
+      {
+        "id": "L7MYC0H51GQ",
+        "title": "Is light a wave or a particle?",
+        "label": "Lecture 13",
+        "chapter": 12,
+        "postulate": 12,
+        "duration": "16:29",
+        "collection": "course",
+        "art": "duality",
+        "on_playlist": true
+      },
+      {
+        "id": "kQy48fMT3ZE",
+        "title": "What lies below the fractal floor?",
+        "label": "Lecture 14",
+        "chapter": 13,
+        "postulate": 8,
+        "duration": "20:23",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "R6etx45o0fg",
+        "title": "What is the weight of Earth?",
+        "label": "Lecture",
+        "chapter": 14,
+        "postulate": 13,
+        "duration": "19:55",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "Fuf2CfKwqEI",
+        "title": "Where does the quantum fit?",
+        "label": "Lecture 16",
+        "chapter": 15,
+        "postulate": 25,
+        "duration": "15:03",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "e7iJ7VNFq9k",
+        "title": "Ancient Indian physics and modern questions",
+        "label": "Lecture 17",
+        "chapter": 16,
+        "postulate": 26,
+        "duration": "20:01",
+        "collection": "course",
+        "on_playlist": false
+      },
+      {
+        "id": "z7qPWsTcgkM",
+        "title": "The cause of weight",
+        "label": "Lecture 18",
+        "chapter": 17,
+        "postulate": 16,
+        "duration": "18:07",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "LvWQsTwDtA4",
+        "title": "Three channels of gravity",
+        "label": "Lecture 19",
+        "chapter": 18,
+        "postulate": 15,
+        "duration": "23:05",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "2M3bfQw-Xlo",
+        "title": "Coupled rotation",
+        "label": "Lecture 20",
+        "chapter": 19,
+        "postulate": 20,
+        "duration": "20:08",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "H55F3gV35Y4",
+        "title": "Winds in the plenum",
+        "label": "Lecture 21",
+        "chapter": 20,
+        "postulate": 20,
+        "duration": "12:19",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "JxksoRLoOD8",
+        "title": "Axiom or theorem?",
+        "label": "Lecture 22",
+        "chapter": 21,
+        "postulate": 27,
+        "duration": "20:06",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "cplFwgGmM40",
+        "title": "General relativity through the plenum, part 1",
+        "label": "Lecture 23",
+        "chapter": 22,
+        "postulate": 22,
+        "duration": "24:15",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "ITpYCn526jY",
+        "title": "General relativity through the plenum, part 2",
+        "label": "Lecture 24",
+        "chapter": 22,
+        "postulate": 28,
+        "duration": "20:57",
+        "collection": "course",
+        "on_playlist": true
+      },
+      {
+        "id": "Egp3GFChtCc",
+        "title": "The ledger",
+        "label": "Lecture 25",
+        "chapter": 23,
+        "postulate": 27,
+        "duration": "13:30",
+        "collection": "course",
+        "art": "ledger",
+        "on_playlist": true
+      },
+      {
+        "id": "xsuxOA5slgE",
+        "title": "What is gravity?",
+        "label": "Gravity",
+        "chapter": 17,
+        "postulate": 16,
+        "duration": "37:43",
+        "collection": "companion",
+        "art": "gravity",
+        "on_playlist": false,
+        "playlist_version": "-WNRWzrQ4g8"
+      },
+      {
+        "id": "GQmtxdXNViY",
+        "title": "How does the Sun keep planets in orbit?",
+        "label": "Orbits",
+        "chapter": 19,
+        "postulate": 20,
+        "duration": "29:42",
+        "collection": "companion",
+        "art": "orbit",
+        "on_playlist": true
+      },
+      {
+        "id": "nd0aWjayLbM",
+        "title": "The seen and the unseen",
+        "label": "Postulate 1",
+        "chapter": 1,
+        "postulate": 1,
+        "duration": "1:05",
+        "collection": "shorts",
+        "on_playlist": false
+      },
+      {
+        "id": "5E9PbsULJO0",
+        "title": "One plenum",
+        "label": "Postulate 2",
+        "chapter": 8,
+        "postulate": 2,
+        "duration": "1:05",
+        "collection": "shorts",
+        "on_playlist": false
+      }
+    ]
+  },
+  "outline": {
+    "pages": 771,
+    "chapters": {
+      "0": {
+        "label": "Prologue",
+        "title": "The Standard Model and IME Cosmos",
+        "page": 19
+      },
+      "1": {
+        "label": "Chapter 1",
+        "title": "The Medium Question",
+        "page": 48
+      },
+      "2": {
+        "label": "Chapter 2",
+        "title": "The Fundamental Nature of Dimensions",
+        "page": 92
+      },
+      "3": {
+        "label": "Chapter 3",
+        "title": "The Fundamental Nature of Space and Time",
+        "page": 117
+      },
+      "4": {
+        "label": "Chapter 4",
+        "title": "The Three Constituents: Information, Magnetism and the Electrostatic Plenum",
+        "page": 163
+      },
+      "5": {
+        "label": "Chapter 5",
+        "title": "The Birth of the Cosmos",
+        "page": 192
+      },
+      "6": {
+        "label": "Chapter 6",
+        "title": "The Fractal Cosmos: Floor, Ceiling and Nodes",
+        "page": 217
+      },
+      "7": {
+        "label": "Chapter 7",
+        "title": "The Cell of Space: The Rhombic Dodecahedron and the Information Geometry",
+        "page": 238
+      },
+      "8": {
+        "label": "Chapter 8",
+        "title": "The Superfluid Plenum: Three Layers, Quantised Circulation and a Medium That Spends Nothing",
+        "page": 258
+      },
+      "9": {
+        "label": "Chapter 9",
+        "title": "The Shape of the Cosmos: Sphere, Torus and Disc",
+        "page": 292
+      },
+      "10": {
+        "label": "Chapter 10",
+        "title": "Magnetic Pinch and Planarity: Why the Heavens Are Flat",
+        "page": 318
+      },
+      "11": {
+        "label": "Chapter 11",
+        "title": "Light and the Variable Speed of Light",
+        "page": 338
+      },
+      "12": {
+        "label": "Chapter 12",
+        "title": "Wave and Particle: The Quantum of Light",
+        "page": 372
+      },
+      "13": {
+        "label": "Chapter 13",
+        "title": "Below the Floor: The Base Unit, Mass and the Vacuum",
+        "page": 396
+      },
+      "14": {
+        "label": "Chapter 14",
+        "title": "Weighing the World: Mass from the Atom to the Earth",
+        "page": 425
+      },
+      "15": {
+        "label": "Chapter 15",
+        "title": "The Quantum Cosine: Entanglement and the Information Grid",
+        "page": 457
+      },
+      "16": {
+        "label": "Chapter 16",
+        "title": "Principles of the Quantum World: The Vaiśeṣika Categories as an Ontology for Quanta",
+        "page": 474
+      },
+      "17": {
+        "label": "Chapter 17",
+        "title": "The Cause of Weight: Pressure, Flow and the Theory of g",
+        "page": 510
+      },
+      "18": {
+        "label": "Chapter 18",
+        "title": "Three Channels: The Equivalence Principle as a Theorem",
+        "page": 534
+      },
+      "19": {
+        "label": "Chapter 19",
+        "title": "Coupled Rotation: Magnetism, Spin and the Architecture of the Solar System",
+        "page": 573
+      },
+      "20": {
+        "label": "Chapter 20",
+        "title": "Winds in the Plenum: Electrodynamic Meteorology Revisited",
+        "page": 603
+      },
+      "21": {
+        "label": "Chapter 21",
+        "title": "Axiom or Theorem? The Philosophy of the Programme",
+        "page": 621
+      },
+      "22": {
+        "label": "Chapter 22",
+        "title": "General Relativity Through the Plenum: Einstein’s Paper of 1916, Section by Section",
+        "page": 647
+      },
+      "23": {
+        "label": "Chapter 23",
+        "title": "The Ledger: What Stands, What Is Predicted, What Remains Open",
+        "page": 700
+      },
+      "A": {
+        "label": "Appendix A",
+        "title": "Derivations",
+        "page": 719
+      },
+      "B": {
+        "label": "Appendix B",
+        "title": "Data Tables",
+        "page": 725
+      },
+      "C": {
+        "label": "Appendix C",
+        "title": "Analysis Code",
+        "page": 728
+      },
+      "D": {
+        "label": "Appendix D",
+        "title": "Glossary of Sanskrit Terms and Texts",
+        "page": 734
+      },
+      "E": {
+        "label": "Appendix E",
+        "title": "Image Credits",
+        "page": 738
+      },
+      "F": {
+        "label": "Appendix F",
+        "title": "Principles and Postulates",
+        "page": 750
+      }
+    }
+  }
+}
