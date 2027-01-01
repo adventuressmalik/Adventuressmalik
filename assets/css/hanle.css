@@ -1,0 +1,323 @@
+/* Film and companion article: tailored to adventuressmalik.com 3D brushed-metal theme. */
+.hanle-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.3rem);
+  background: var(--metal-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-1), var(--metal-bevel);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.hanle-feature:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-2), var(--metal-bevel);
+  border-color: var(--accent-bright);
+}
+.hanle-feature-media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #08182b;
+}
+.hanle-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.hanle-feature:hover img {
+  transform: scale(1.03);
+}
+.hanle-play-badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(11, 42, 79, 0.88);
+  border: 1.5px solid rgba(135, 206, 250, 0.72);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.hanle-feature:hover .hanle-play-badge,
+.hanle-ep-card:hover .hanle-play-badge {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: rgba(204, 24, 30, 0.94);
+  border-color: rgba(255, 255, 255, 0.85);
+}
+.hanle-play-badge svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  margin-left: 3px;
+}
+
+.hanle-copy {
+  padding: clamp(1.1rem, 3vw, 2.1rem);
+}
+.hanle-copy h2 {
+  font-family: var(--display);
+  margin: 0.4rem 0 0.7rem;
+  font-size: clamp(1.35rem, 2.5vw, 2.05rem);
+  line-height: 1.28;
+}
+.hanle-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.1rem 0 0;
+}
+
+.hanle-watch {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+.hanle-watch h1 {
+  font-size: clamp(1.85rem, 4.5vw, 3.05rem);
+  line-height: 1.18;
+  margin: 0.5rem 0;
+}
+.hanle-meta {
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.65rem;
+  font-size: 0.9rem;
+  margin: 0.85rem 0 1.25rem;
+}
+.hanle-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--metal-bg);
+  border: 1px solid var(--line);
+  box-shadow: var(--metal-bevel);
+}
+
+.hanle-player {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  background: #081426;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-2);
+}
+.hanle-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Series & Editions thumbnail gallery */
+.hanle-episodes-section {
+  padding: 2.5rem 0 1rem;
+}
+.hanle-ep-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-top: 1.25rem;
+}
+.hanle-ep-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--metal-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-1), var(--metal-bevel);
+  transition: transform 0.26s ease, box-shadow 0.26s ease, border-color 0.26s ease;
+}
+.hanle-ep-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-2), var(--metal-bevel);
+  border-color: var(--accent-bright);
+}
+.hanle-ep-card.is-upcoming {
+  opacity: 0.94;
+}
+.hanle-thumb-wrap {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #08182b;
+  overflow: hidden;
+}
+.hanle-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.hanle-ep-card:hover .hanle-thumb-wrap img {
+  transform: scale(1.03);
+}
+.hanle-ep-pill {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(11, 42, 79, 0.88);
+  color: #eef8ff;
+  border: 1px solid rgba(135, 206, 250, 0.55);
+  backdrop-filter: blur(6px);
+}
+.hanle-ep-pill.is-live {
+  background: rgba(14, 124, 134, 0.92);
+  border-color: rgba(181, 240, 245, 0.75);
+}
+.hanle-ep-body {
+  padding: 1.15rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+.hanle-ep-body h3 {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  margin: 0;
+  line-height: 1.35;
+}
+.hanle-ep-body p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+.hanle-ep-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: auto;
+  padding-top: 0.65rem;
+}
+
+.hanle-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 18rem);
+  align-items: start;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin: 2rem 0 3rem;
+}
+.hanle-reading {
+  font-family: var(--reading);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+.hanle-reading h2 {
+  font-family: var(--display);
+  font-size: clamp(1.22rem, 2.4vw, 1.65rem);
+  line-height: 1.38;
+  margin: 1.85rem 0 0.65rem;
+}
+.hanle-reading p {
+  margin: 0 0 1rem;
+}
+.hanle-reading a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.hanle-reading ul,
+.hanle-reading ol {
+  padding-left: 1.35rem;
+}
+.hanle-aside {
+  background: var(--metal-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.9rem;
+  box-shadow: var(--shadow-1), var(--metal-bevel);
+}
+.hanle-aside img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+.hanle-aside .hanle-aside-cap {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0.7rem 0 0;
+  text-align: center;
+}
+.hanle-note {
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent-bright);
+  background: var(--metal-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1), var(--metal-bevel);
+  margin: 1.5rem 0;
+}
+.hanle-note h2 {
+  margin: 0 0 0.55rem;
+}
+.hanle-article {
+  max-width: 48rem;
+  margin-inline: auto;
+  padding: 0 0 2.75rem;
+}
+.hanle-article figure {
+  margin: 1.5rem 0;
+}
+.hanle-article figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--shadow-1);
+  display: block;
+}
+.hanle-article figcaption {
+  font-family: var(--body);
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-top: 0.55rem;
+}
+.hanle-article blockquote {
+  margin: 1.35rem 0;
+  padding: 0.95rem 1.2rem;
+  border-left: 4px solid var(--accent-bright);
+  background: var(--metal-bg);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 1.18rem;
+  font-style: italic;
+  color: var(--text);
+  box-shadow: var(--shadow-1);
+}
+
+@media (max-width: 52rem) {
+  .hanle-feature,
+  .hanle-detail,
+  .hanle-ep-grid {
+    grid-template-columns: 1fr;
+  }
+  .hanle-aside {
+    max-width: 20rem;
+    margin: 0 auto;
+  }
+  .hanle-copy {
+    padding: 1.15rem;
+  }
+}

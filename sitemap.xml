@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.adventuressmalik.com/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://www.adventuressmalik.com/</loc><lastmod>2027-01-01</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.adventuressmalik.com/library/</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.adventuressmalik.com/library/read/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.adventuressmalik.com/science/</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.adventuressmalik.com/science/</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.adventuressmalik.com/ime-cosmos/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.adventuressmalik.com/ime-cosmos/guide.html</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.adventuressmalik.com/philosophy/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
@@ -34,4 +34,18 @@
   <url><loc>https://www.adventuressmalik.com/library/read/?slug=sat-rajas-tamas-ka-brahmand</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.adventuressmalik.com/library/read/?slug=air-regulations-in-india-hindi</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.adventuressmalik.com/library/read/?slug=atut-swasthya-hindi</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url>
+    <loc>https://www.adventuressmalik.com/films/a-night-at-hanle-the-dark-sky/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.adventuressmalik.com/assets/films/yt-ep1-en.jpg</video:thumbnail_loc>
+      <video:title>A Night at Hanle: The Dark Sky</video:title>
+      <video:description>Watch the free documentary by Dr Satinder Singh Malik: a conversation in Hanle, Ladakh, about empty space and the unconfirmed IME Cosmos proposal.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oLyamFkfNf0</video:player_loc>
+      <video:duration>2858</video:duration>
+      <video:publication_date>2027-01-01T08:00:29+05:30</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+  <url><loc>https://www.adventuressmalik.com/articles/why-i-made-a-night-at-hanle/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
 </urlset>

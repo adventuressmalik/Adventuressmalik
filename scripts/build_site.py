@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from PIL import Image
 
-APEX_DIR = Path(r"D:\Trading\apex")
+APEX_DIR = Path(__file__).resolve().parent.parent
 BOOK_SRC_DIR = Path(r"H:\Book Improvement")
 RESEARCH_SRC_DIR = Path(r"H:\Documents\Research")
 KB_JSON_PATH = Path(r"E:\Knowledge Base\kb_data\extracted_data.json")
@@ -946,6 +946,8 @@ def build_search_index(catalog, papers, ventures):
             "url": v["url"],
         })
     pages = [
+        ('Page', 'A Night at Hanle: The Dark Sky', '/films/a-night-at-hanle-the-dark-sky/', 'Watch the full free documentary set in Hanle, Ladakh. Explore empty space, cosmology and IME Cosmos.'),
+        ('Page', 'Why I Made A Night at Hanle: The Dark Sky', '/articles/why-i-made-a-night-at-hanle/', 'The director’s motivation, nine fictional characters and the AI-assisted production process.'),
         ("Page", "My Journey & Biography", "/journey/", "IAF Su-30 MKI fighter pilot, airline captain, mountaineer, researcher, author, and musician."),
         ("Page", "Aviation Portfolio", "/aviation/", "Indian Air Force Su-30 MKI career and commercial airline captaincy."),
         ("Page", "Mountaineering & Adventures", "/adventures/", "Kilimanjaro, Mt Elbrus, Stok Kangri, Antarctica, Mt Kailash & Mansarovar."),
@@ -969,14 +971,18 @@ def build_sitemap_and_robots(catalog):
         "/", "/library/", "/library/read/", "/science/", "/ime-cosmos/", "/ime-cosmos/guide.html", "/philosophy/",
         "/journey/", "/aviation/", "/adventures/", "/lectures/", "/music/",
         "/ventures/", "/contact/", "/search/",
+        "/films/a-night-at-hanle-the-dark-sky/", "/articles/why-i-made-a-night-at-hanle/",
     ]
     for b in catalog:
         if b["rights"] == "free-read":
             urls.append(f"/library/read/?slug={b['slug']}")
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
     for u in urls:
+        if u == "/films/a-night-at-hanle-the-dark-sky/":
+            lines.append('  <url>\n    <loc>https://www.adventuressmalik.com/films/a-night-at-hanle-the-dark-sky/</loc>\n    <lastmod>2027-01-01</lastmod>\n    <video:video>\n      <video:thumbnail_loc>https://www.adventuressmalik.com/assets/films/yt-ep1-en.jpg</video:thumbnail_loc>\n      <video:title>A Night at Hanle: The Dark Sky</video:title>\n      <video:description>Watch the free documentary by Dr Satinder Singh Malik: a conversation in Hanle, Ladakh, about empty space and the unconfirmed IME Cosmos proposal.</video:description>\n      <video:player_loc>https://www.youtube.com/embed/oLyamFkfNf0</video:player_loc>\n      <video:duration>2858</video:duration>\n      <video:publication_date>2027-01-01T08:00:29+05:30</video:publication_date>\n      <video:requires_subscription>no</video:requires_subscription>\n    </video:video>\n  </url>')
+            continue
         prio = "1.0" if u == "/" else ("0.9" if u in ("/library/", "/science/", "/ventures/", "/journey/") else "0.7")
         lines.append(f"  <url><loc>{base}{html.escape(u)}</loc><lastmod>{today}</lastmod><priority>{prio}</priority></url>")
     lines.append("</urlset>")
