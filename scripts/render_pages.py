@@ -263,7 +263,7 @@ def render_home(books, papers, ventures):
         ],
     }, ensure_ascii=False, indent=2)
 
-    body = f"""{page_head("Dr Satinder Singh Malik — Books, Science & Aviation", "Official site of Dr Satinder Singh Malik — aviator, mountaineer, author & physicist. Read free English & Hindi books, explore Science & IME Cosmos papers, and ventures.", "/", "", "", schema)}
+    body = f"""{page_head("Dr Satinder Singh Malik — Books, Science & Aviation", "Official site of Dr Satinder Singh Malik — aviator, mountaineer, author & physicist. Read free English & Hindi books, explore Science & IME Cosmos papers, and ventures.", "/", "", '<link rel="stylesheet" href="assets/css/hanle.css?v=20270101">', schema)}
 {site_header("home", "")}
 <main id="main-content">
 
@@ -306,6 +306,22 @@ def render_home(books, papers, ventures):
     </div>
   </div>
 </div>
+
+<section id="hanle-film" aria-label="Featured documentary">
+  <div class="wrap-wide">
+<div class="hanle-feature">
+  <a href="films/a-night-at-hanle-the-dark-sky/" aria-label="Watch A Night at Hanle: The Dark Sky">
+    <img src="assets/films/hanle-horizontal.webp" width="1600" height="900" alt="A Night at Hanle: The Dark Sky official poster" loading="lazy" decoding="async">
+  </a>
+  <div class="hanle-copy">
+    <p class="eyebrow">New documentary · BlueMax Studios</p>
+    <h2>A Night at Hanle: The Dark Sky</h2>
+    <p>From a fighter pilot’s question to a campfire beneath the stars of Ladakh. Explore established physics, philosophy and the director’s unconfirmed IME Cosmos proposal.</p>
+    <div class="hanle-actions"><a class="btn btn-primary" href="films/a-night-at-hanle-the-dark-sky/">Watch free →</a><a class="btn btn-secondary" href="articles/why-i-made-a-night-at-hanle/">The story behind the film →</a></div>
+  </div>
+</div>
+  </div>
+</section>
 
 <section id="library-preview">
   <div class="wrap-wide">

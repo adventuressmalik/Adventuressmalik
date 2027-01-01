@@ -556,5 +556,23 @@
     "language": "en",
     "category": "Site",
     "url": "/contact/"
+  },
+  {
+    "type": "Page",
+    "title": "A Night at Hanle: The Dark Sky",
+    "subtitle": "Feature documentary · BlueMax Studios",
+    "description": "Watch the full free documentary set in Hanle, Ladakh. Explore empty space, cosmology and IME Cosmos.",
+    "language": "en",
+    "category": "Site",
+    "url": "/films/a-night-at-hanle-the-dark-sky/"
+  },
+  {
+    "type": "Page",
+    "title": "Why I Made A Night at Hanle: The Dark Sky",
+    "subtitle": "Film journal · Science, aviation and philosophy",
+    "description": "The director’s motivation, nine fictional characters and the AI-assisted production process.",
+    "language": "en",
+    "category": "Site",
+    "url": "/articles/why-i-made-a-night-at-hanle/"
   }
 ]
